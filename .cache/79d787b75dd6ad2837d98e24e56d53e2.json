@@ -1,0 +1,70 @@
+[
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bedroom",
+        "strength": 1.0,
+        "reason": "living room and bedroom lie away from road, face sun and have access to garden"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "living room should be positioned to face the sun"
+  },
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "living_room",
+        "strength": 1.0,
+        "reason": "living room and bedroom lie away from road, face sun and have access to garden"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "bedroom should be positioned to face the sun"
+  },
+  {
+    "type": "garage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "vehicular access should be stopped short of houses"
+  },
+  {
+    "type": "utility",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "utility room should be designed to accommodate service vehicles"
+  }
+]

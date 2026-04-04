@@ -1,0 +1,81 @@
+[
+  {
+    "type": "sauna",
+    "building_type": "general",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "changing_room",
+        "strength": 1.0,
+        "reason": "Sauna with lobby between bathr 1\u20146, & changing rm 2"
+      },
+      {
+        "type": "bathroom",
+        "strength": 1.0,
+        "reason": "Sauna with lobby between bathr 1\u20146, & changing rm 2"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 16,
+    "notes": "Bathing area small as possible, 16 m2 2500 high."
+  },
+  {
+    "type": "changing_room",
+    "building_type": "general",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "sauna",
+        "strength": 1.0,
+        "reason": "Sauna with lobby between bathr 1\u20146, & changing rm 2"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Changing: open rm or cabins, twice as many as visitors at peak times (public sauna)."
+  },
+  {
+    "type": "rest_room",
+    "building_type": "general",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "sauna",
+        "strength": 0.5,
+        "reason": "Rest rm: rest benches for half guests in sauna area, remote from functional area."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Rest rm: rest benches for half guests in sauna area, remote from functional area."
+  },
+  {
+    "type": "water_room",
+    "building_type": "general",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Shower or water rm: where possible separated for initial washing and water cooling, 1 1/2\u2014twice size of sauna area, without wood if possible."
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "type": "auditorium",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "stage",
+        "strength": 1.0,
+        "reason": "In halls used for concerts treat stage and audience seating as 1 volume."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "projection beam",
+        "reason": "Balcony overhangs positioned clear of projection beam."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Max sight line angle from balcony to stage: 30 degrees."
+  },
+  {
+    "type": "stage",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Width of stage twice stage opening."
+  },
+  {
+    "type": "fireman's_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Fireman's room 800 wide, 2200 high scenery at each side of stage, with view and exit to stage."
+  }
+]

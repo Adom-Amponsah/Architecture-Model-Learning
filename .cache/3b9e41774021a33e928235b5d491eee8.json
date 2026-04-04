@@ -1,0 +1,120 @@
+[
+  {
+    "type": "shop",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Shops should be situated for max impact related to trade potential and should be seen from as many angles as possible."
+  },
+  {
+    "type": "stock_room",
+    "building_type": "retail",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "shop",
+        "strength": 1.0,
+        "reason": "Stock & despatch rooms to be separated from sales areas by fire walls and floors."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "These to be treated as separate storage areas and to comply with restrictions on compartment size."
+  },
+  {
+    "type": "entrance",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "In building of over 1500 m2 usable floor area all yards should have entrances and exits sited as far apart as possible."
+  },
+  {
+    "type": "exit",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Exit doors to open outwards: no sliding doors."
+  },
+  {
+    "type": "stair",
+    "building_type": "retail",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "From each part of upper floor minimum 2 stairs, within distance of 30.5 m."
+  },
+  {
+    "type": "bakery",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Shop well ventilated, if possible with steam extractor."
+  },
+  {
+    "type": "fish_shop",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Shop must be well equipped with ventilation devices."
+  },
+  {
+    "type": "butcher_shop",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Walls: tiles, mosaic etc, washable."
+  }
+]

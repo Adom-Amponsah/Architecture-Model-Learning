@@ -1,0 +1,107 @@
+[
+  {
+    "type": "outpatients_department",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "plaster_rm",
+        "strength": 0.5,
+        "reason": "After consultation patients may be sent directly or by appointment for further diagnosis and/or treatment to units within OPD, eg plaster rm."
+      },
+      {
+        "type": "physiotherapy",
+        "strength": 0.5,
+        "reason": "After consultation patients may be sent directly or by appointment for further diagnosis and/or treatment to units within OPD, eg physiotherapy."
+      },
+      {
+        "type": "operating_theatre",
+        "strength": 0.5,
+        "reason": "After consultation patients may be sent directly or by appointment for further diagnosis and/or treatment to units within OPD, eg operating theatre."
+      },
+      {
+        "type": "endoscopy_rm",
+        "strength": 0.5,
+        "reason": "After consultation patients may be sent directly or by appointment for further diagnosis and/or treatment to units within OPD, eg endoscopy rm."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Clinics should have own reception point and waiting area 36 m2 (based on 1.4 m2/P)."
+  },
+  {
+    "type": "endoscopy_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 17.28,
+    "notes": "Endoscopy rm requires accn available for patients under sedation and perhaps ante-rm for pre-medication and holding."
+  },
+  {
+    "type": "plaster_application_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 33.5,
+    "notes": "Plaster application rm serves OPD & A & E not suitable for general anaesthesia because more than 1 P space."
+  },
+  {
+    "type": "plaster_removal_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 22.3,
+    "notes": "Plaster removal rm serves OPD & A & E."
+  },
+  {
+    "type": "cleansing_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 13.4,
+    "notes": null
+  },
+  {
+    "type": "wheelchair_lay",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 2.56,
+    "notes": null
+  }
+]

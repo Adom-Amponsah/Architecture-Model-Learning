@@ -1,0 +1,35 @@
+[
+  {
+    "type": "wc_cubicle",
+    "building_type": "general",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "door",
+        "reason": "In small rm, such as wc cubicles, side-hung doors should open outwards or sliding doors should be used."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Designer should check whether doors swinging outwards into corridors or public areas such as washrm likely to be hazardous."
+  },
+  {
+    "type": "corridor",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Corridors should be not less than 1200 wide for wheelchair users to position themselves to open doors in end wall of corridor or at side."
+  }
+]

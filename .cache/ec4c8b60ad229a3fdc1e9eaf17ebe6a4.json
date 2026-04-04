@@ -1,0 +1,72 @@
+[
+  {
+    "type": "student_hostel",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 10,
+    "notes": "Single students generally need accommodation for 30\u201433 weeks/year."
+  },
+  {
+    "type": "dining_room",
+    "building_type": "residential",
+    "zone": "semi_public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 1.2,
+    "notes": "Dining kitchens not intended for full meal service with utility space allow 1.2\u20141.6 m2/student."
+  },
+  {
+    "type": "common_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 0.9,
+    "notes": "Large common room area should be provided within the hostel."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "semi_public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 2,
+    "notes": "Cooking and dining areas should be separated with dining room located where all students pass it."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Sanitary provision should be 1 wc/6 students; 1 bath/6 students, or 1 shower/12 students."
+  }
+]

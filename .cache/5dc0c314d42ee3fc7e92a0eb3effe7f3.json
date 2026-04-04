@@ -1,0 +1,58 @@
+[
+  {
+    "type": "auditorium",
+    "building_type": "theatre",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Distance from eye of seated spectator to Arrival Point of Sight (APS) must be calculated for optimal sight lines."
+  },
+  {
+    "type": "foyer",
+    "building_type": "theatre",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 100,
+    "notes": "Foyers for theatres can be 100\u2014500 m2 per person."
+  },
+  {
+    "type": "cloakroom",
+    "building_type": "theatre",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Modern cloakroom systems include self-service lockable coat-hangers or limited length counters with a minimum number of attendants."
+  },
+  {
+    "type": "toilet",
+    "building_type": "theatre",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Toilets must comply with licensing requirements."
+  }
+]

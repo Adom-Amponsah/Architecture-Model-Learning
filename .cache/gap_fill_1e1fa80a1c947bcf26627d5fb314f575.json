@@ -1,0 +1,1261 @@
+[
+  {
+    "type": "basement",
+    "building_type": "general",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "below_ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A floor of a building which is partly or entirely below ground level. Often used for storage, utility spaces, or additional living areas."
+  },
+  {
+    "type": "chiller_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Noise and vibration from equipment."
+      },
+      {
+        "type": "bedroom",
+        "reason": "Noise and vibration from equipment."
+      },
+      {
+        "type": "quiet_space",
+        "reason": "Noise and vibration from equipment."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A dedicated room housing the chiller and associated equipment for a building's HVAC system. Requires acoustic isolation and robust ventilation."
+  },
+  {
+    "type": "cool_space",
+    "building_type": "general",
+    "zone": "public",
+    "group": "amenity",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Heat sources."
+      },
+      {
+        "type": "chiller_room",
+        "reason": "Heat and noise sources."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A space designed to provide thermal comfort during hot weather, often with passive cooling strategies or mechanical air conditioning. Can be a designated refuge area."
+  },
+  {
+    "type": "quiet_space",
+    "building_type": "general",
+    "zone": "public",
+    "group": "amenity",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "chiller_room",
+        "reason": "Noise."
+      },
+      {
+        "type": "main_restaurant",
+        "reason": "Noise."
+      },
+      {
+        "type": "lobby",
+        "reason": "High traffic and noise."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 5,
+    "notes": "A designated area for relaxation, meditation, or focused work, acoustically isolated from louder building functions."
+  },
+  {
+    "type": "admin_services",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "administrative",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "Easy access for public and staff."
+      },
+      {
+        "type": "lobby",
+        "strength": 0.7,
+        "reason": "Easy access for public and staff."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "operating_theatre",
+        "reason": "Separates public/admin functions from sterile clinical areas."
+      },
+      {
+        "type": "inpatient_care",
+        "reason": "Reduces traffic and noise in patient areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A zone or department containing offices for hospital management, finance, human resources, and patient records. Typically located near the main entrance for public accessibility."
+  },
+  {
+    "type": "ambulatory_care",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "Easy access for outpatients."
+      },
+      {
+        "type": "radiology",
+        "strength": 0.5,
+        "reason": "Shared diagnostic services."
+      },
+      {
+        "type": "pharmacy",
+        "strength": 0.5,
+        "reason": "Convenience for patients."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "inpatient_care",
+        "reason": "Separates outpatient and inpatient flows to prevent cross-contamination and improve efficiency."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Also known as an outpatient department. Provides medical services to patients who are not hospitalized. Includes consultation rooms, examination rooms, and minor procedure areas."
+  },
+  {
+    "type": "casualty_department",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "emergency",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "ambulance_bay",
+        "strength": 1,
+        "reason": "Direct, weather-protected access for emergency vehicles."
+      },
+      {
+        "type": "radiology",
+        "strength": 0.7,
+        "reason": "Rapid access to diagnostic imaging is critical."
+      },
+      {
+        "type": "operating_theatre",
+        "strength": 0.5,
+        "reason": "Quick transfer of critical patients for surgery."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "admin_services",
+        "reason": "Separates emergency traffic from general administrative functions."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Also known as the Emergency Department (ED) or Accident & Emergency (A&E). Provides immediate treatment for acute illnesses and injuries. Must have its own dedicated, easily accessible entrance."
+  },
+  {
+    "type": "education_and_research",
+    "building_type": "hospital",
+    "zone": "semi_restricted",
+    "group": "academic",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "library",
+        "strength": 0.5,
+        "reason": "Access to reference materials."
+      },
+      {
+        "type": "admin_services",
+        "strength": 0.3,
+        "reason": "Administrative support."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "casualty_department",
+        "reason": "Separates academic functions from high-stress emergency zones."
+      },
+      {
+        "type": "inpatient_care",
+        "reason": "Minimizes disruption to patient areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Area dedicated to medical training, academic activities, and clinical research. May include lecture halls, seminar rooms, laboratories, and offices for academic staff."
+  },
+  {
+    "type": "inpatient_care",
+    "building_type": "hospital",
+    "zone": "restricted",
+    "group": "clinical",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "nurses_station",
+        "strength": 1,
+        "reason": "Central point for patient monitoring and staff coordination."
+      },
+      {
+        "type": "clean_utility",
+        "strength": 0.7,
+        "reason": "Easy access to clean supplies."
+      },
+      {
+        "type": "soiled_utility",
+        "strength": 0.7,
+        "reason": "Safe disposal of waste."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "main_entrance",
+        "reason": "Reduces public traffic and noise, enhancing patient privacy and rest."
+      },
+      {
+        "type": "casualty_department",
+        "reason": "Separates scheduled care from emergency chaos."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A unit or ward providing accommodation and care for patients staying in the hospital overnight or longer. Consists of patient rooms, support spaces, and staff areas."
+  },
+  {
+    "type": "operating_theatre",
+    "building_type": "hospital",
+    "zone": "sterile",
+    "group": "surgical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "scrub_room",
+        "strength": 1,
+        "reason": "Essential for surgical team to perform pre-operative scrubbing."
+      },
+      {
+        "type": "sterile_storage",
+        "strength": 0.7,
+        "reason": "Immediate access to sterile instruments and supplies."
+      },
+      {
+        "type": "recovery_room",
+        "strength": 0.7,
+        "reason": "Efficient patient transfer post-operation."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "main_public_corridor",
+        "reason": "Maintains sterility and prevents unauthorized access."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 37,
+    "notes": "A highly controlled, sterile environment where surgical procedures are performed. Part of the larger surgery suite. Requires specialized ventilation (positive pressure) and finishes."
+  },
+  {
+    "type": "plaster_room",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "casualty_department",
+        "strength": 0.7,
+        "reason": "Frequently used for fracture treatment from emergency cases."
+      },
+      {
+        "type": "orthopedic_clinic",
+        "strength": 0.7,
+        "reason": "Directly supports orthopedic outpatient services."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "operating_theatre",
+        "reason": "Plaster dust is a contaminant and must be kept far from sterile environments."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 15,
+    "notes": "A room equipped for applying and removing plaster or synthetic casts. Requires durable, easily cleanable surfaces and special plumbing with a plaster trap."
+  },
+  {
+    "type": "radiology",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "diagnostic",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "casualty_department",
+        "strength": 0.7,
+        "reason": "Critical for rapid diagnosis of emergency patients."
+      },
+      {
+        "type": "ambulatory_care",
+        "strength": 0.5,
+        "reason": "Supports outpatient diagnostic needs."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The department providing medical imaging services, such as X-ray, CT, MRI, and ultrasound. Rooms require radiation shielding and specialized structural and electrical provisions."
+  },
+  {
+    "type": "short_stay_ward",
+    "building_type": "hospital",
+    "zone": "restricted",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "casualty_department",
+        "strength": 0.7,
+        "reason": "For observation of patients from the ED who do not require full admission."
+      },
+      {
+        "type": "surgery_suite",
+        "strength": 0.5,
+        "reason": "For pre- and post-operative care for minor day surgeries."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "long_term_inpatient_care",
+        "reason": "Different patient acuity and care models."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A clinical unit for patients who require a brief period of observation or recovery, typically less than 24-48 hours, before being discharged."
+  },
+  {
+    "type": "surgery_suite",
+    "building_type": "hospital",
+    "zone": "sterile",
+    "group": "surgical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "central_sterile_services_department",
+        "strength": 0.7,
+        "reason": "Efficient flow of sterile and used instruments."
+      },
+      {
+        "type": "intensive_care_unit",
+        "strength": 0.5,
+        "reason": "Facilitates transfer of critically ill post-operative patients."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "main_public_corridor",
+        "reason": "Maintains a sterile boundary and controls access."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A controlled, restricted area containing operating theatres, pre-operative holding areas, recovery rooms (PACU), and staff support spaces. Access is strictly limited."
+  },
+  {
+    "type": "surgical_outpatients",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "ambulatory_care",
+        "strength": 0.7,
+        "reason": "Often co-located as part of the overall outpatient services."
+      },
+      {
+        "type": "radiology",
+        "strength": 0.3,
+        "reason": "For pre-operative diagnostic imaging."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "inpatient_care",
+        "reason": "Separates outpatient and inpatient flows."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A clinic for patients requiring surgical consultation, pre-operative assessment, or post-operative follow-up, who are not admitted to the hospital."
+  },
+  {
+    "type": "cashier",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "administrative",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "front_desk",
+        "strength": 1,
+        "reason": "Integral part of the check-in/check-out process."
+      },
+      {
+        "type": "lobby",
+        "strength": 0.7,
+        "reason": "Direct access for guests."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Noise and security concerns."
+      }
+    ],
+    "open_to": [
+      "lobby"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 3,
+    "notes": "A specific station, often part of the front desk, for handling financial transactions such as bill settlement and currency exchange."
+  },
+  {
+    "type": "hallway",
+    "building_type": "hotel",
+    "zone": "semi_public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "guest_room",
+        "strength": 1,
+        "reason": "Provides primary access to guest rooms."
+      },
+      {
+        "type": "elevator_lobby",
+        "strength": 1,
+        "reason": "Connects vertical and horizontal circulation."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A corridor providing access to guest rooms and service areas on a given floor. Design should consider acoustics, lighting, and durability."
+  },
+  {
+    "type": "main_restaurant",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "food_and_beverage",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_kitchen",
+        "strength": 1,
+        "reason": "Essential for food service operations."
+      },
+      {
+        "type": "lobby",
+        "strength": 0.7,
+        "reason": "Easy access for guests and non-resident patrons."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Noise, cooking odors, and late-night activity can disturb guests."
+      }
+    ],
+    "open_to": [
+      "lobby",
+      "bar"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The primary dining venue in a hotel, serving breakfast, lunch, and dinner. Requires a strong connection between front-of-house (dining area) and back-of-house (kitchen)."
+  },
+  {
+    "type": "porter",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "service",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 1,
+        "reason": "To greet guests and handle luggage upon arrival."
+      },
+      {
+        "type": "luggage_storage",
+        "strength": 0.7,
+        "reason": "Secure and convenient storage of guest baggage."
+      }
+    ],
+    "avoid": [],
+    "open_to": [
+      "lobby"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 4,
+    "notes": "A designated station or desk for the bell captain or porters, typically located near the main entrance to assist guests with luggage and inquiries."
+  },
+  {
+    "type": "hallway",
+    "building_type": "library",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "reading_area",
+        "strength": 0.5,
+        "reason": "Connects different functional zones."
+      },
+      {
+        "type": "stacks",
+        "strength": 0.5,
+        "reason": "Provides access to book collections."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A corridor used for circulation within the library. Should be designed to minimize noise transmission to quiet study areas."
+  },
+  {
+    "type": "library_catalogue",
+    "building_type": "library",
+    "zone": "public",
+    "group": "information",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "First point of call for users to find resources."
+      },
+      {
+        "type": "information_desk",
+        "strength": 0.7,
+        "reason": "Staff assistance is often required."
+      },
+      {
+        "type": "stacks",
+        "strength": 0.5,
+        "reason": "Logical proximity to the collection it indexes."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "quiet_study_area",
+        "reason": "Activity and conversation can be disruptive."
+      }
+    ],
+    "open_to": [
+      "lobby",
+      "main_reading_room"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The area where users can search the library's collection. Historically card catalogues, now typically a cluster of computer terminals (OPACs)."
+  },
+  {
+    "type": "window",
+    "building_type": "office",
+    "zone": "n_a",
+    "group": "component",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "An opening in the wall of an office building, fitted with glass in a frame to admit light or air and allow people to see out. Considered a building component, not a room."
+  },
+  {
+    "type": "childrens_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "master_bedroom",
+        "strength": 0.5,
+        "reason": "Proximity for parental supervision of young children."
+      },
+      {
+        "type": "bathroom",
+        "strength": 0.5,
+        "reason": "Convenient access."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Noise from social areas can disturb sleep."
+      },
+      {
+        "type": "garage",
+        "reason": "Fumes and safety concerns."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 7,
+    "notes": "A bedroom designated for a child, often designed to accommodate both sleep and play."
+  },
+  {
+    "type": "conservatory",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "living_room",
+        "strength": 0.7,
+        "reason": "Acts as an extension of the main living space."
+      },
+      {
+        "type": "dining_room",
+        "strength": 0.7,
+        "reason": "Acts as an extension of the main living space."
+      },
+      {
+        "type": "garden",
+        "strength": 1,
+        "reason": "Provides a transition between indoors and outdoors."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "Poor thermal and acoustic separation."
+      }
+    ],
+    "open_to": [
+      "living_room",
+      "dining_room",
+      "kitchen"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 8,
+    "notes": "A room with a glass roof and walls, attached to a house at one side. Used as a sun lounge or for growing plants. Subject to significant solar gain."
+  },
+  {
+    "type": "corridor",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bedroom",
+        "strength": 0.7,
+        "reason": "Provides access to private rooms."
+      },
+      {
+        "type": "bathroom",
+        "strength": 0.7,
+        "reason": "Provides access to private rooms."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An enclosed passageway connecting different areas of a residence, typically the private zones like bedrooms and bathrooms."
+  },
+  {
+    "type": "exterior_wall",
+    "building_type": "residential",
+    "zone": "n_a",
+    "group": "component",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "The external vertical envelope of a building. A structural and environmental separator. Considered a building component, not a room."
+  },
+  {
+    "type": "food_storage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1,
+        "reason": "Essential for efficient meal preparation."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "hot_water_cylinder_cupboard",
+        "reason": "Heat can spoil food."
+      },
+      {
+        "type": "bathroom",
+        "reason": "Hygiene concerns."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1,
+    "notes": "A general term for an area used to store food, which could be a pantry, larder, or a large cupboard. Should be cool, dry, and well-ventilated."
+  },
+  {
+    "type": "hallway",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "entrance",
+        "strength": 1,
+        "reason": "Forms the main entry sequence."
+      },
+      {
+        "type": "living_room",
+        "strength": 0.7,
+        "reason": "Connects entrance to main social space."
+      },
+      {
+        "type": "stair",
+        "strength": 0.7,
+        "reason": "Connects to vertical circulation."
+      }
+    ],
+    "avoid": [],
+    "open_to": [
+      "living_room",
+      "dining_room"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The main circulation space upon entering a house, providing access to other rooms. Distinct from a corridor which typically serves private areas."
+  },
+  {
+    "type": "home_office",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Noise and distractions from main social area."
+      },
+      {
+        "type": "childrens_room",
+        "reason": "Noise and distractions."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 4.5,
+    "notes": "A space designated for professional work from home. Requires good lighting, power/data access, and acoustic separation from household activities."
+  },
+  {
+    "type": "hot_water_cylinder_cupboard",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bathroom",
+        "strength": 0.5,
+        "reason": "Minimizes pipe runs to major hot water outlets."
+      },
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "Minimizes pipe runs to major hot water outlets."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "Noise from the system can be disruptive."
+      },
+      {
+        "type": "pantry",
+        "reason": "Heat can spoil food."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1,
+    "notes": "A cupboard housing the hot water cylinder and associated controls. Often used for airing clothes. Also known as an airing cupboard."
+  },
+  {
+    "type": "laundry_area",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "Proximity to plumbing and services."
+      },
+      {
+        "type": "bathroom",
+        "strength": 0.5,
+        "reason": "Proximity to plumbing and where soiled laundry is generated."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Noise and vibration from appliances."
+      },
+      {
+        "type": "bedroom",
+        "reason": "Noise and vibration from appliances."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 2,
+    "notes": "A space dedicated to washing and drying clothes, containing a washing machine and often a dryer. Can be a separate utility room or a designated alcove."
+  },
+  {
+    "type": "music_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "recreation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "Acoustic separation is critical to avoid disturbing sleep."
+      },
+      {
+        "type": "home_office",
+        "reason": "Acoustic separation is critical to avoid disturbing work."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 9,
+    "notes": "A room designed for playing and listening to music, requiring special attention to acoustic treatment to control reverberation and sound transmission."
+  },
+  {
+    "type": "pantry",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1,
+        "reason": "Direct access is essential for cooking workflow."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "hot_water_cylinder_cupboard",
+        "reason": "Heat sources can cause food to spoil."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1.5,
+    "notes": "A small room or large cupboard, typically walk-in, used for storing dry goods, non-perishable food, and sometimes kitchenware. Should be kept cool and dry."
+  },
+  {
+    "type": "refuse_storage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "service_entrance",
+        "strength": 0.7,
+        "reason": "Easy removal of waste without passing through main living areas."
+      },
+      {
+        "type": "garage",
+        "strength": 0.5,
+        "reason": "Convenient location for external access."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Odors and hygiene."
+      },
+      {
+        "type": "living_room",
+        "reason": "Odors and aesthetics."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1.5,
+    "notes": "A designated area, often external or in a garage, for storing household waste bins before collection. Should be well-ventilated and easily accessible from outside."
+  },
+  {
+    "type": "scullery",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1,
+        "reason": "Functions as a secondary kitchen space for washing up and messy prep."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dining_room",
+        "reason": "Noise and mess should be concealed from the dining area."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 4,
+    "notes": "A small room adjoining a kitchen where washing up and other dirty household work is done. Often contains a large sink, dishwasher, and additional counter space."
+  },
+  {
+    "type": "service_entrance",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 0.7,
+        "reason": "Convenient for bringing in groceries."
+      },
+      {
+        "type": "utility_room",
+        "strength": 0.7,
+        "reason": "Provides access for muddy boots, pets, and service personnel."
+      },
+      {
+        "type": "garage",
+        "strength": 0.5,
+        "reason": "Commonly provides a link between the garage and the house."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Separates service traffic from formal social areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 2,
+    "notes": "A secondary entrance to a house, used for deliveries, tradespeople, and daily family use. Often leads into a utility room or mudroom."
+  },
+  {
+    "type": "toilet",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "sanitary",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "hallway",
+        "strength": 0.7,
+        "reason": "Accessible for guests and from main living areas."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Hygiene standards and building regulations often require a lobby or two doors between a toilet and a kitchen."
+      },
+      {
+        "type": "dining_room",
+        "reason": "Acoustic and olfactory privacy."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1.2,
+    "notes": "A room containing only a WC and possibly a small hand basin. Also known as a powder room or WC. Distinct from a bathroom, which also contains a bath or shower."
+  },
+  {
+    "type": "window",
+    "building_type": "residential",
+    "zone": "n_a",
+    "group": "component",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "An opening in the wall of a residence, fitted with glass in a frame to admit light or air and allow people to see out. Considered a building component, not a room."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "school",
+    "zone": "public",
+    "group": "sanitary",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "corridor",
+        "strength": 1,
+        "reason": "Must be easily accessible from main circulation routes."
+      },
+      {
+        "type": "playground",
+        "strength": 0.5,
+        "reason": "Convenient access from outdoor play areas."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "library",
+        "reason": "Noise and potential for disruption."
+      },
+      {
+        "type": "kitchen",
+        "reason": "Hygiene regulations require separation."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A facility with multiple toilets and sinks for student use. Design must prioritize durability, ease of cleaning, and supervision."
+  },
+  {
+    "type": "design_studio",
+    "building_type": "school",
+    "zone": "semi_public",
+    "group": "academic",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "workshop",
+        "strength": 0.7,
+        "reason": "Easy access to fabrication tools (e.g., wood shop, 3D printers)."
+      },
+      {
+        "type": "storage",
+        "strength": 0.5,
+        "reason": "For materials and student projects."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "library",
+        "reason": "Studio activities are often noisy and collaborative, conflicting with the need for quiet study."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 50,
+    "notes": "A large, open-plan classroom for subjects like art, architecture, or design technology. Requires ample natural light (often north-facing), durable surfaces, and flexible layouts."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "school",
+    "zone": "service",
+    "group": "food_and_beverage",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "cafeteria",
+        "strength": 1,
+        "reason": "Essential for an efficient food service line."
+      },
+      {
+        "type": "loading_dock",
+        "strength": 0.7,
+        "reason": "For receiving food deliveries."
+      },
+      {
+        "type": "storage",
+        "strength": 0.7,
+        "reason": "For dry goods, refrigerated, and frozen food."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "classroom",
+        "reason": "Noise, odors, and safety concerns."
+      },
+      {
+        "type": "library",
+        "reason": "Noise and odors."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A commercial-scale kitchen for preparing student meals. Must meet stringent health and safety codes, with clear zones for prep, cooking, and washing."
+  },
+  {
+    "type": "storage",
+    "building_type": "school",
+    "zone": "service",
+    "group": "storage_utility",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "classroom",
+        "strength": 0.5,
+        "reason": "For teaching supplies."
+      },
+      {
+        "type": "gymnasium",
+        "strength": 0.5,
+        "reason": "For sports equipment."
+      },
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "For food supplies."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "A general-purpose room for storing equipment, supplies, or records. Location and size depend on the specific function it serves."
+  },
+  {
+    "type": "student_bedroom",
+    "building_type": "school",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bathroom",
+        "strength": 0.7,
+        "reason": "Convenient access for residents."
+      },
+      {
+        "type": "common_room",
+        "strength": 0.5,
+        "reason": "Provides a social space for the residential unit."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "gymnasium",
+        "reason": "Noise from activities can disturb rest and study."
+      },
+      {
+        "type": "cafeteria",
+        "reason": "Noise and odors."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 7,
+    "notes": "A room in a boarding school or dormitory providing sleeping and study space for one or more students."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "type": "heavy_duty_industrial_building",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "production",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Designed to accept large scale batch or mass production systems."
+  },
+  {
+    "type": "high_technology_industrial_building",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "production",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "May require undercroft for bulk process access & services routing."
+  },
+  {
+    "type": "warehouse",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Typically high dense storage for bulk stock to exploit handling techniques."
+  },
+  {
+    "type": "high_bay_warehouse",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Integral rack structure for storage heights to 30 m to exploit automated handling techniques."
+  }
+]

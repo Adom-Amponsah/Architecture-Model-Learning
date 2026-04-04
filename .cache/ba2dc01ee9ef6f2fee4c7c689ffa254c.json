@@ -1,0 +1,58 @@
+[
+  {
+    "type": "office",
+    "building_type": "office",
+    "zone": "private",
+    "group": "workplace",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Core in multi-storey office bldg should occupy no more than 20% of GOA."
+  },
+  {
+    "type": "primary_circulation",
+    "building_type": "office",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Primary circulation usually takes up between 10 and 15% of net usable area."
+  },
+  {
+    "type": "special_area",
+    "building_type": "office",
+    "zone": "private",
+    "group": "workplace",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Special areas should be convertible to work place area."
+  },
+  {
+    "type": "cleaners_cupboard",
+    "building_type": "office",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 2,
+    "notes": "Provide cleaners' cupboard (min 2 m2) containing sto and slop-hopper on each floor of multi-storey office bldg."
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "type": "sick_box",
+    "building_type": "general",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "other_boxes",
+        "reason": "should be away from other boxes but within sight of other horses"
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 15.75,
+    "notes": "door should be in 2 leaves for horse to look out or be enclosed if requires complete quiet"
+  },
+  {
+    "type": "stable",
+    "building_type": "general",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "loose boxes and stalls"
+  },
+  {
+    "type": "indoor_school",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 4000,
+    "notes": "mm h needed for jumping 4000, 5000 preferable"
+  },
+  {
+    "type": "feed_rm",
+    "building_type": "general",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "size depends on number of horses and method of buying feed"
+  },
+  {
+    "type": "tack_rm",
+    "building_type": "general",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "BHS recommends 1 tack rm/15 horses"
+  },
+  {
+    "type": "clean_rm",
+    "building_type": "general",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "in larger establishments separate cleaning rm desirable"
+  },
+  {
+    "type": "administration_office",
+    "building_type": "general",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "includes reception off, manager's off, staff rm, first aid rm, lavatories, changing rm"
+  }
+]

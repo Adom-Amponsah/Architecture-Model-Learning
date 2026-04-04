@@ -1,0 +1,58 @@
+[
+  {
+    "type": "stairs",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Must have landing at top and bottom with going not less than width of stair. Max of 16 risers allowed in each flight. Clear headroom of 2000 must be maintained. Rises must be the same throughout stairway. Continuous handrails required on any flight rising more than 600."
+  },
+  {
+    "type": "fire_escape_stairs",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Must be built within enclosed shaft with walls of given fire resistance and self-closing doors. Stairs from upper floors must not continue in unobstructed flight past ground floor to basement."
+  },
+  {
+    "type": "escalators",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "UK regulation limits angle of elevation to 35\u00b0 when rise does not exceed 6 m and speed along line of slope not greater than 0.5 m/s. In all other instances angle must not exceed 30\u00b0."
+  },
+  {
+    "type": "paternoster_elevators",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Car dimensions limited to clear height of 2200; width and depth to between 900 and 1000 with max floor area 0.93 m2. Max permissible speed 0.4 m/s. Paternosters generally inappropriate in buildings used by general public, by children and by disabled."
+  }
+]

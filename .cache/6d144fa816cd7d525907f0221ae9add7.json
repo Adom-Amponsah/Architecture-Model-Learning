@@ -1,0 +1,116 @@
+[
+  {
+    "type": "motel_unit",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "hilly_terrain",
+        "reason": "avoid hilly terrain because of noise of vehicles braking and changing gear."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": 16,
+    "notes": "Provide inter-communicating doors between units so that suites may be formed."
+  },
+  {
+    "type": "reception",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "parking_area",
+        "strength": 1.0,
+        "reason": "Exit through reception (control and return of keys)."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Entrance leads to reception (short stop), then to parking area (carport or garage) near as possible to room."
+  },
+  {
+    "type": "central_room",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Provide large central room for all guests, with recesses for writing and reading, card tables, radio, television, souvenir shops etc."
+  },
+  {
+    "type": "linen_room",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "1 centrally situated linen room with 5 sets linen/B (1 being used, 3 in storage, 1 in laundry)."
+  },
+  {
+    "type": "cleaners_room",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Cleaner's room accommodates trolley (cart) with compartments for clean and dirty linen, soap, bath salts, toilet paper, vacuum cleaner, broom, floor polish etc."
+  },
+  {
+    "type": "telephone_box",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Telephone boxes should have provision for sitting and writing, and have maps, directories etc available as mostly used for long-distance calls."
+  },
+  {
+    "type": "play_area",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "guest_rooms",
+        "reason": "Play areas some distance away to avoid disturbing resting guests."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "type": "meeting_room",
+    "building_type": "office",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "primary_circulation",
+        "strength": 1.0,
+        "reason": "located in group adjacent to primary circulation, to limit disturbance of individuals"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 6,
+    "notes": "provision for group of workplaces"
+  },
+  {
+    "type": "interview_room",
+    "building_type": "office",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 1.0,
+        "reason": "close to main entrance & dept with major usage"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 2,
+    "notes": "aural & visual privacy required"
+  },
+  {
+    "type": "conference_room",
+    "building_type": "office",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "audience_assembly_area",
+        "strength": 1.0,
+        "reason": "adjacent area for audience to assemble before meeting"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 15,
+    "notes": "easy access for visitors"
+  }
+]

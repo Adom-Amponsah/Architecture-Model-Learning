@@ -1,0 +1,64 @@
+[
+  {
+    "type": "sales_area",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "entrance",
+        "strength": 1.0,
+        "reason": "Sales areas should be immediately above one another and as near entrance floor as possible."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 3000,
+    "notes": "Sales areas should be minimum 3000 high."
+  },
+  {
+    "type": "staff_wc",
+    "building_type": "retail",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Should be at minimum rate of 1 for 25 females, 1 for every 25 males up to 100 and 1 for every 40 thereafter; however, ratio of 1:15 recommended."
+  },
+  {
+    "type": "staff_room",
+    "building_type": "retail",
+    "zone": "private",
+    "group": "service",
+    "floor": "upper",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Staff room preferably on top floor."
+  },
+  {
+    "type": "goods_delivery",
+    "building_type": "retail",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Separated from customer circulation, frequently in goods yard or by delivery ramps."
+  }
+]

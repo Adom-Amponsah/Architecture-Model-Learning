@@ -1,0 +1,90 @@
+[
+  {
+    "type": "consult_exam",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "therapeutic_social_areas",
+        "strength": 1.0,
+        "reason": "Consult/exam rm separated from therapeutic/social areas."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "nurse_working_rm",
+        "strength": 1.0,
+        "reason": "Wards joined with core of nurse working rm."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Good ventilation required: allow for 6 air changes/hr at peak times."
+  },
+  {
+    "type": "day_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Day rm and therapeutic activity rm assume special significance."
+  },
+  {
+    "type": "exercise_dayr",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "kitchen",
+    "building_type": "hospital",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "canteen",
+        "strength": 1.0,
+        "reason": "Kitchen also provides staff meals in small canteen."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": null
+  }
+]

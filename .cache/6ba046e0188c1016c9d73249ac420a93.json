@@ -1,0 +1,32 @@
+[
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "cooking",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "sink",
+        "strength": 1.0,
+        "reason": "A dishwasher is desired, it should be located at the sink center."
+      },
+      {
+        "type": "range",
+        "strength": 1.0,
+        "reason": "A work triangle is an efficient kitchen arrangement."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "non-working areas",
+        "reason": "Any plan that interrupts this continuity with doors, or with non-working areas or facilities, is faulty."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The relative location of work centers should permit a continuity of kitchen activities."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "type": "changing_room",
+    "building_type": "general",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "pool",
+        "strength": 1.0,
+        "reason": "accessible from hall, separated by sex; not inside pool area"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 1.0,
+    "notes": "1 do unit till 1.5 m2 pool area; common changing rm as extra space."
+  },
+  {
+    "type": "pool",
+    "building_type": "general",
+    "zone": "public",
+    "group": "recreation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 312.5,
+    "notes": "indoor swimming b: pool 12.5 x 25m; training pool 6 x 12.5 m."
+  }
+]

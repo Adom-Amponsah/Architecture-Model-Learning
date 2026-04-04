@@ -1,0 +1,33 @@
+[
+  {
+    "type": "gas_meter_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "utility",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "physical_damage",
+        "reason": "Meters should not be exposed to the possibility of physical damage."
+      },
+      {
+        "type": "damp",
+        "reason": "Meters should not be exposed to continuous damp or wet."
+      },
+      {
+        "type": "temperature_changes",
+        "reason": "Meters should not be exposed to excessive changes of temperature."
+      },
+      {
+        "type": "flame_or_electric_sparks",
+        "reason": "Meters should not be exposed to the possibility of contact with flame or electric sparks."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Gas meters must be separated from electric meters by a fire partition."
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "type": "dining_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "direct access from kitchen or pantry essential"
+      },
+      {
+        "type": "living_room",
+        "strength": 0.5,
+        "reason": "sometimes with provision to combine it with living rm for special occasions"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Doors in rm corners convenient."
+  },
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "dining_room",
+        "strength": 0.5,
+        "reason": "Dr & liv both opening on to ter, ensuring good daylight"
+      },
+      {
+        "type": "music_room",
+        "strength": 1.0,
+        "reason": "Music room: next to living rm"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Living rm usually multi-purpose; layout and furnishing vary widely with different uses."
+  },
+  {
+    "type": "music_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "living_room",
+        "strength": 1.0,
+        "reason": "Music room: next to living rm"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "For acoustical reasons rm shape usually square with wood panelling."
+  },
+  {
+    "type": "study",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "living_room",
+        "strength": 0.5,
+        "reason": "Near entrance and living rm"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "fitted with desk, bookshelves, filing system, seating area."
+  },
+  {
+    "type": "library",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "N orientation."
+  },
+  {
+    "type": "children's_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "away from living rm but easy supervision essential."
+  }
+]

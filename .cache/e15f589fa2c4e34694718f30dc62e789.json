@@ -1,0 +1,30 @@
+[
+  {
+    "type": "library",
+    "building_type": "library",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 8000,
+    "notes": "Community libraries should provide space for more than 320,000 volumes and 3,000 current journals."
+  },
+  {
+    "type": "hospital",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Hospitals should be designed to accommodate both inpatient and outpatient care."
+  }
+]

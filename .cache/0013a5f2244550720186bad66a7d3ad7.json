@@ -1,0 +1,30 @@
+[
+  {
+    "type": "library",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 65,
+    "notes": "Patients' library will serve both ambulant and bedfast and open for limited periods during day."
+  },
+  {
+    "type": "changing_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0.48,
+    "notes": "Changing room a for complete change using hanging baskets for clothing storage."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "type": "dining",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 1.0,
+    "notes": "Centralised dining normal: 1, 2 or 3 sittings, depending on school policy. Space can be sub-divided to be more intimate and to identify groups of pupils. Allow 1 m2/P and adequate air space."
+  },
+  {
+    "type": "day_room",
+    "building_type": "school",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 2.3,
+    "notes": "Provide more than 2.3 m2/P, preferably 4.5 m2. Should consist of common rm, library, hobbies rm, quiet rm, games rm, radio and tv rm."
+  },
+  {
+    "type": "sick_room",
+    "building_type": "school",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 7.4,
+    "notes": "In small schools placed near matron next to general sleeping quarters. In large schools can be in separate bldg with doctors and nurses quarters and dental suite. Provide separately for boys and girls. 1 sick rm/20 P. Allow 7.4 ma/bed with 1 800 between any 2 beds."
+  },
+  {
+    "type": "bedroom",
+    "building_type": "boarding_school",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 6.0,
+    "notes": "Separate bedroom 6 m2, preferably 9 m2; USA mm 8.4 m2, preferred 10.2 m2. Beds should not be arranged in tiers."
+  }
+]

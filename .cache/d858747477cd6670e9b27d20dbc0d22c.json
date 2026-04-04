@@ -1,0 +1,64 @@
+[
+  {
+    "type": "intensive_care",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "operating_theatre",
+        "strength": 1.0,
+        "reason": "Intensive care units must therefore be close to operating theatres."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 11,
+    "notes": "Unit must be sized for bed, equipment, and people."
+  },
+  {
+    "type": "cardiac_surgical",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Requires bio-chemistry lab; some research and staff areas can be shared."
+  },
+  {
+    "type": "transplant",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Need paired operating theatres, one for donor, one recipient."
+  },
+  {
+    "type": "limb_fitting_centre",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "If centre provides early post-operative walking training, hostel type beds may be required in or close to it."
+  }
+]

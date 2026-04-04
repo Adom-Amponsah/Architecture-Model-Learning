@@ -1,0 +1,27 @@
+[
+  {
+    "type": "laundry_room",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "there should be a barrier of some type, at least a counter, between the two"
+      }
+    ],
+    "avoid": [
+      {
+        "type": "basement",
+        "reason": "generally, basements are not considered desirable locations because of their inconvenience, dampness, and lack of adequate light"
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "the space should be dry, heated, and well lighted, with sufficient electrical outlets"
+  }
+]

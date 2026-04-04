@@ -1,0 +1,76 @@
+[
+  {
+    "type": "strong_room",
+    "building_type": "bank",
+    "zone": "private",
+    "group": "security",
+    "floor": "basement",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Strong room doors and armoured doors pivot gently on steel hinges without dropping; can withstand any attack and fitted with unpierceable, indestructible steel plates."
+  },
+  {
+    "type": "banking_hall",
+    "building_type": "bank",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "strong_room",
+        "strength": 1.0,
+        "reason": "Route to deposit boxes (often in basement): from banking hall through partition into passage."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Banking hall sometimes fitted with bench seats or chairs for waiting and writing desks for customers."
+  },
+  {
+    "type": "cash_counter",
+    "building_type": "bank",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "banking_hall",
+        "strength": 1.0,
+        "reason": "Cashier positions nowadays in Europe usually completely protected with bullet-proof reinforced glass."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Underneath counter normally standard type steel cabinets."
+  },
+  {
+    "type": "customer_service_office",
+    "building_type": "bank",
+    "zone": "private",
+    "group": "social",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "banking_hall",
+        "strength": 1.0,
+        "reason": "Other offices serving customers, eg manager, credit dept, auditing dept, usually next to banking hall."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Usually has separate ante-room."
+  }
+]

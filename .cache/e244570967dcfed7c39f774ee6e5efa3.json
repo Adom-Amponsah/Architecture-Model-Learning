@@ -1,0 +1,44 @@
+[
+  {
+    "type": "indoor_garden",
+    "building_type": "general",
+    "zone": "private",
+    "group": "hobby",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Indoor gardens lend adjacent room spacious feeling: plants freshen air, add hum, provide hobby, educate children."
+  },
+  {
+    "type": "roof_garden",
+    "building_type": "general",
+    "zone": "private",
+    "group": "hobby",
+    "floor": "upper",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Consider shade from nearby building, wind and smog when choosing location and plants for roof garden."
+  },
+  {
+    "type": "water_lily_pool",
+    "building_type": "general",
+    "zone": "private",
+    "group": "hobby",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Pools must be sited for max sun, high enough ensure ground water not enter pool in heavy rain, near water supply if no automatic supply."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Minimum length for a room which must contain a baby grand piano is approximately 20'."
+  },
+  {
+    "type": "dining_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Minimum clearance around dining table should be 3'-0'."
+  }
+]

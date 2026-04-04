@@ -1,0 +1,44 @@
+[
+  {
+    "type": "exhibition_room",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": 6.0,
+    "notes": "Exhibits must be so placed as to be seen without effort: calls for selective and spacious arrangement, with variety and suitable room shape and sequence."
+  },
+  {
+    "type": "gallery",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": 10.0,
+    "notes": "Best hanging position for smaller pictures: point of emphasis (level of horizon in picture) at eye level."
+  },
+  {
+    "type": "lecture_room",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Side room for packing, despatch, transparency section, restoration workshops, lecture room."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "type": "swimming_pool",
+    "building_type": "general",
+    "zone": "private",
+    "group": "recreational",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "rest_room",
+        "strength": 1.0,
+        "reason": "close to rest rm (for use on cool days)"
+      },
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "within view of kitchen (children in sight)"
+      },
+      {
+        "type": "living_room",
+        "strength": 0.5,
+        "reason": "within view of living rm (for operation of automatic gate)"
+      }
+    ],
+    "avoid": [
+      {
+        "type": "deciduous_trees",
+        "reason": "No deciduous trees or shrubs by pool to avoid leaves dropping"
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 60,
+    "notes": "Depth of water to chin height, of mother not children."
+  }
+]

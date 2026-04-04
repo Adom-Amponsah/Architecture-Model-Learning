@@ -1,0 +1,64 @@
+[
+  {
+    "type": "mosque",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "ablutions",
+        "strength": 0.5,
+        "reason": "Ablutions are important for the faith."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 0,
+    "notes": "Main architectural feature mihrab basic to all mosques: set in wall facing Mecca."
+  },
+  {
+    "type": "synagogue",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0,
+    "notes": "Dual function of place of worship and of social or community meetings tends demand complex of bldg."
+  },
+  {
+    "type": "mortuary",
+    "building_type": "general",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 0,
+    "notes": "Temperature in mortuary must be maintained between 2\u00b0 to 12\u00b0C."
+  },
+  {
+    "type": "chapel",
+    "building_type": "general",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0,
+    "notes": "Size of chapel varies: must be at least 100 seats and 100 standing places."
+  }
+]

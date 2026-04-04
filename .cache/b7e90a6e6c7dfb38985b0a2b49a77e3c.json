@@ -1,0 +1,55 @@
+[
+  {
+    "type": "office",
+    "building_type": "office",
+    "zone": "private",
+    "group": "workplace",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "power_outlet",
+        "strength": 1.0,
+        "reason": "Each work place must be next to outlets for power and telephone."
+      },
+      {
+        "type": "telephone_outlet",
+        "strength": 1.0,
+        "reason": "Each work place must be next to outlets for power and telephone."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 10,
+    "notes": "UK statutory minimum of workplace area excluding any ancillary is approximately 4 m\u00b2."
+  },
+  {
+    "type": "meeting_room",
+    "building_type": "office",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Meeting rooms may need special ventilation or air-conditioning."
+  },
+  {
+    "type": "computer_room",
+    "building_type": "office",
+    "zone": "private",
+    "group": "workplace",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Computer rooms may need special ventilation or air-conditioning."
+  }
+]

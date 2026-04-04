@@ -1,0 +1,81 @@
+[
+  {
+    "type": "kitchen",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "catering",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "main restaurant",
+        "strength": 1.0,
+        "reason": "main kitchen should be on level with main restaurant"
+      },
+      {
+        "type": "service elevators",
+        "strength": 1.0,
+        "reason": "food service area not next to kitchen should be linked by service elevators"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Kitchen, cold rm and food sto area should be planned to be locked off from staff when not in use."
+  },
+  {
+    "type": "food_store",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "catering",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "food and drink sto should be under control of storeman"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Cold rm temp: deep freeze\u201420\u00b0C, chill rm 2 to 3\u00b0C."
+  },
+  {
+    "type": "staff_canteen",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "staff accommodation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Canteen should be accessible without staff having to go through kitchen."
+  },
+  {
+    "type": "administration_office",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "administration",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "reception",
+        "strength": 0.5,
+        "reason": "preferably near reception"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 0.3,
+    "notes": "Space allowance for offices is 0.3\u20140.4 m2/rm."
+  }
+]

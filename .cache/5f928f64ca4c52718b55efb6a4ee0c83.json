@@ -1,0 +1,44 @@
+[
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "At least 2 in should be allowed as clearance between walls and furniture; 3 in between furniture units."
+  },
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "42 in at one side or foot of bed for dressing; 6 in between side of bed and side of dresser or chest; 36 in in front of dresser, closet, and chest of drawers; 24 in for major circulation path (door to closet, etc.); 22 in on one side of bed for circulation; 12 in on least used side of double bed."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "cooking",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The kitchen should be well ventilated, with an exhaust fan to remove objectionable kitchen odors."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "nursery",
+    "building_type": "school",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 60.0,
+    "notes": "nursery unit as integral part of design yet with degree of independence"
+  },
+  {
+    "type": "local_centre",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 70.0,
+    "notes": "centres grouped round common areas"
+  },
+  {
+    "type": "shared_area",
+    "building_type": "school",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "shared areas designed in terms of room for specific subjects"
+  },
+  {
+    "type": "dining",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "dining shared with upper school"
+  },
+  {
+    "type": "gym",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "gym shared with upper school"
+  }
+]

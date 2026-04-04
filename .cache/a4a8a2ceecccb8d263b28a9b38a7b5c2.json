@@ -1,0 +1,81 @@
+[
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "entrance_hall",
+        "strength": 1.0,
+        "reason": "Bedr doors opening into private entrance hall should wherever possible be nearer to entrance door than living rm or kitchen."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "access_balcony",
+        "reason": "Avoid bedr beneath access balconies or adjoining elevators, stairs or refuse chutes."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "1 plus alternative escape route from every bedr with door more than 7500 from entrance door."
+  },
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Living & kitchen separated from bedr by self-closing fr door."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Entrance door at liv level."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "living_room",
+        "strength": 1.0,
+        "reason": "Living & kitchen separated from bedr by self-closing fr door."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Entrance door at liv level."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Internal bathr and wc require mech ventilation, either individually or by common ducting."
+  }
+]

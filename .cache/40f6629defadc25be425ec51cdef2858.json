@@ -1,0 +1,82 @@
+[
+  {
+    "type": "guest_bedroom",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bathroom",
+        "strength": 1.0,
+        "reason": "Most new hotels planned with private bathr attached to bedr."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 15,
+    "notes": "In medium tariff hotels 2-B rm typically approx 15\u201417 m2. High tariff hotels may have rm up to 28 m2, excluding lobby and bathr but including sitting area."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "guest_bedroom",
+        "strength": 1.0,
+        "reason": "Most new hotels planned with private bathr attached to bedr."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Bathr normally contain wc, wash basin or vanity unit with mirror over, bath with shower."
+  },
+  {
+    "type": "maid_room",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "service_elevator",
+        "strength": 1.0,
+        "reason": "Maids' rm should be centrally located and close to service elevators."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "These should contain space for service trolleys (carts), soiled linen hampers, clean linen racks and rubbish sacks."
+  },
+  {
+    "type": "corridor",
+    "building_type": "hotel",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "guest_bedroom",
+        "strength": 1.0,
+        "reason": "Partitions separating guest rm from corridors to have 1 hour resistance unless automatic sprinklers installed."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Corridors not over-long; may be 1200\u20142000 wide according type of hotel."
+  }
+]

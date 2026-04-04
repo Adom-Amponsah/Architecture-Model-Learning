@@ -1,0 +1,44 @@
+[
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 0,
+    "notes": "Loading bays should be designed to accommodate vehicle manoeuvring and parking."
+  },
+  {
+    "type": "pallet_storage",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Pallet storage areas should have aisles of specific widths depending on the handling method."
+  },
+  {
+    "type": "warehouse",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Natural lighting in warehouses can be a disadvantage due to temperature increase and package fade."
+  }
+]

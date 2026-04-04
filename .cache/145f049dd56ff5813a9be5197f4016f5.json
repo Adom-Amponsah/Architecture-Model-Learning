@@ -1,0 +1,36 @@
+[
+  {
+    "type": "laundry_space",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Laundry area needs space for washing machine and drier, for storing cleaning materials and possibly for storing dirty washing."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bedroom",
+        "strength": 1.0,
+        "reason": "for convenience should be close to bedrooms."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Best daylight orientation for bathroom SE\u2013NW; for ease of installation should be related to other rooms requiring services."
+  }
+]

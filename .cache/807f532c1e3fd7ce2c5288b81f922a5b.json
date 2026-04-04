@@ -1,0 +1,30 @@
+[
+  {
+    "type": "radiator_space",
+    "building_type": "general",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "If radiator under shelf, clearance of twice the height from face of radiator to wall required above radiator; clearance of 1\u00bd times the height required under radiator."
+  },
+  {
+    "type": "natural_convector",
+    "building_type": "general",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Opening at bottom should not be less than width of finned tube. Inside depth of casing should only allow 6 mm clearance for finned tube. Grille at top should have at least 70% open area."
+  }
+]

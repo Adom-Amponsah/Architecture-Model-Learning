@@ -1,0 +1,30 @@
+[
+  {
+    "type": "waiting_area",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Waiting areas should accommodate movement."
+  },
+  {
+    "type": "washroom",
+    "building_type": "general",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Washrooms in domestic settings require specific space needs."
+  }
+]

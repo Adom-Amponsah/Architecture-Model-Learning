@@ -1,0 +1,16 @@
+[
+  {
+    "type": "side_lit_room",
+    "building_type": "general",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": 12,
+    "notes": "To obtain average daylight factor (DF) of 6% in a room with floor area 12 m2, glazing area of approximately 3.6 m2 is required."
+  }
+]

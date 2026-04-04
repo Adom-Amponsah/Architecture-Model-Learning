@@ -1,0 +1,44 @@
+[
+  {
+    "type": "dining_area",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "eating",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Minimum space for passage behind chairs is 22 in; satisfactory range is 22 to 25 in."
+  },
+  {
+    "type": "combined_living_dining_space",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "For adjacent spaces to be considered a combined room, the clear opening between them should permit common use of the spaces, usually necessitating an opening of at least 8 ft."
+  },
+  {
+    "type": "dining_area_kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "eating",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "A combination dining area-kitchen is preferred as it provides space which can be used by some occupants of small houses and apartments."
+  }
+]

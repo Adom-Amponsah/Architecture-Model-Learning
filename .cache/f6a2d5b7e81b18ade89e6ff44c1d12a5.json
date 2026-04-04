@@ -1,0 +1,72 @@
+[
+  {
+    "type": "bedroom_primary",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 9.29,
+    "notes": "Primary bedroom shall have at least 1 uninterrupted wall space of at least 10 ft."
+  },
+  {
+    "type": "bedroom_secondary",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 7.43,
+    "notes": "Minimum area for secondary bedroom is 80 ft\u00b2."
+  },
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Living room should be designed to receive sunlight at some part of the day throughout most of the year."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Kitchen should be designed to receive sunlight at some part of the day throughout most of the year."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Bathroom should have adequate ventilation."
+  }
+]

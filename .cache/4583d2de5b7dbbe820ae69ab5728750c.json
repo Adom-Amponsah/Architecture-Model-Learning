@@ -1,0 +1,30 @@
+[
+  {
+    "type": "corridor",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Limit of free flow conditions in corridors: approx 0.3 P/rn2; higher densities limit individual's ability walk at natural speed and overtake."
+  },
+  {
+    "type": "stairs",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Relation between riser and going for most normal staircases 2R: 1G where R = riser (not greater than 190, or for elderly and ambulant disabled not more than 170: external steps 145 preferred) and G = going (not less than 240, or for elderly and ambulant disabled not less than 250: external steps 370 preferred)."
+  }
+]

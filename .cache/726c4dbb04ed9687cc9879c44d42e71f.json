@@ -1,0 +1,47 @@
+[
+  {
+    "type": "elevator",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lobby",
+        "strength": 1.0,
+        "reason": "Elevator entrances should not lie on opposite sides of circulation route."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "Bedroom should be remote from machine room and walls carrying landing door equipment should not be adjacent to them."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Elevators serving single zone of upper floor should be grouped in plan with interlinked controls."
+  },
+  {
+    "type": "lobby",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "elevator",
+        "strength": 1.0,
+        "reason": "Arrangement of lobbies should allow waiting passenger to move rapidly to whichever car arrives first."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": 15,
+    "notes": "In large building lobby area tends to be 15\u201420 m2 per elevator at ground floor with single group of elevators."
+  }
+]

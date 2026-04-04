@@ -1,0 +1,72 @@
+[
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Loading bays must never be considered in isolation; must be related to circulation and check-off area behind them."
+  },
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Separate loading bays for incoming and despatch are required where manufacturing system involves different characteristics between raw materials and finished products."
+  },
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Ground should be flat (except for local drainage fall) for length of vehicle in front of dock."
+  },
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "If dock shelters or enclosed dock cannot be installed, a canopy is required over loading area; should allow at least 5000 mm clear height."
+  },
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Circulation should be clockwise in right hand drive countries, anti-clockwise in left hand drive."
+  }
+]

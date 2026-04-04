@@ -1,0 +1,44 @@
+[
+  {
+    "type": "hydrotherapy_pool",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Requires changing accn with clothes lockers and sho, including 1 for wheelchair users, recovery areas with couch (1 700 x 2200 deep), utility area for drying costumes and gowns, and possibly washing machine and drier."
+  },
+  {
+    "type": "physiotherapy_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 51.6,
+    "notes": "Must include individual treatment cubicles, walking and other exercise areas, wax treatment rm (high fire risk) and splint rm, with offices, interview rm and linen sto."
+  },
+  {
+    "type": "pathology_lab",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 18,
+    "notes": "Must have lockable door with glazed observation panel and also contain handbasin with bi-flow wrist operative taps, paper towel dispenser and bin near door."
+  }
+]

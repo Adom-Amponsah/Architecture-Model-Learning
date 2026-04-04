@@ -1,0 +1,58 @@
+[
+  {
+    "type": "ice_rink",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Artificial ice rinks with refrigeration system 25 below screed."
+  },
+  {
+    "type": "curling_rink",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 400,
+    "notes": "Ground 42 m; w 4000 (30 x 3000 also possible); intermediate tracks (strips) 1 m."
+  },
+  {
+    "type": "roller_skating_rink",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Impact board 250 h, 30 above track, 800 parapet along all sides."
+  },
+  {
+    "type": "indoor_school",
+    "building_type": "sports",
+    "zone": "private",
+    "group": "instruction",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 840,
+    "notes": "Essential indoor riding space be 42 x 22 m to give 40 x 20 m clear floor space required for elementary dressage."
+  }
+]

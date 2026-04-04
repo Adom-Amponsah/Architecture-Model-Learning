@@ -1,0 +1,44 @@
+[
+  {
+    "type": "waiting_area",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "In foyers and other areas which combine waiting and circulation, density of 0.4 P/m2 is a good overall design."
+  },
+  {
+    "type": "corridor",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Commonly-adopted max density for design of circulation areas: 1.4 P/m2."
+  },
+  {
+    "type": "ramp",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Except for very short ramps, gradient should not exceed 8.5% (1:12) and should not be greater than 5% (1:20) when more than 6000 long."
+  }
+]

@@ -1,0 +1,2078 @@
+[
+  {
+    "type": "ablutions_area",
+    "building_type": "general",
+    "zone": "service",
+    "group": "hygiene",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Hygiene separation and odor control."
+      },
+      {
+        "type": "dining_area",
+        "reason": "Hygiene separation and odor control."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A general term for a room or area equipped with washing facilities, such as toilets, sinks, and showers."
+  },
+  {
+    "type": "basement",
+    "building_type": "general",
+    "zone": "service",
+    "group": "storage",
+    "floor": "basement",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "One or more floors of a building that are either completely or partially below the ground floor, often used for storage, parking, or plant rooms."
+  },
+  {
+    "type": "chiller_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "plant",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "High levels of noise and vibration are disruptive to workspaces."
+      },
+      {
+        "type": "bedroom",
+        "reason": "High levels of noise and vibration are disruptive to sleeping areas."
+      },
+      {
+        "type": "meeting_room",
+        "reason": "High levels of noise and vibration are disruptive to meeting areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A dedicated plant room housing the chiller units for a building's cooling system. Requires acoustic isolation and robust ventilation."
+  },
+  {
+    "type": "delivery_suite",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "nursery",
+        "strength": 0.7,
+        "reason": "Proximity for immediate newborn care."
+      },
+      {
+        "type": "operating_theatre",
+        "strength": 0.7,
+        "reason": "Allows for rapid transfer for emergency Caesarean sections."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "public_area",
+        "reason": "Maintains patient privacy and critical infection control."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 25.0,
+    "notes": "A specialized suite for childbirth, often including a delivery room, recovery area, and support spaces for family and staff."
+  },
+  {
+    "type": "diagnosis_and_treatment_area",
+    "building_type": "hospital",
+    "zone": "semi-private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "waiting_area",
+        "strength": 0.7,
+        "reason": "Manages patient flow from waiting to treatment."
+      },
+      {
+        "type": "radiology",
+        "strength": 0.5,
+        "reason": "Convenient access to diagnostic imaging services."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A broad category for clinical areas where diagnostic procedures and medical treatments are performed, such as consultation rooms, examination rooms, and minor procedure rooms."
+  },
+  {
+    "type": "diagnostic_and_treatment_services",
+    "building_type": "hospital",
+    "zone": "semi-private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "reception",
+        "strength": 0.7,
+        "reason": "Central point for patient intake, scheduling, and administration."
+      },
+      {
+        "type": "medical_ward",
+        "strength": 0.5,
+        "reason": "Facilitates easy access for inpatients requiring services."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A functional department within a hospital that provides diagnostic services (like radiology, pathology) and therapeutic services (like physiotherapy, oncology). This is a collection of related rooms and spaces."
+  },
+  {
+    "type": "educational_area",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "support",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "library",
+        "strength": 0.5,
+        "reason": "Easy access to reference materials for students and staff."
+      },
+      {
+        "type": "staff_room",
+        "strength": 0.3,
+        "reason": "Convenience for staff attending training sessions."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "medical_ward",
+        "reason": "Minimizes noise and disruption to patient recovery areas."
+      },
+      {
+        "type": "operating_theatre",
+        "reason": "Maintains sterility and prevents disruption to surgical areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Areas designated for medical education, training, and conferences, such as lecture halls, seminar rooms, and clinical simulation labs."
+  },
+  {
+    "type": "medical_center",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "treatment",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "Ensures easy public access for outpatients."
+      },
+      {
+        "type": "pharmacy",
+        "strength": 0.5,
+        "reason": "Provides convenient access for patients to fill prescriptions after appointments."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Often refers to a comprehensive outpatient facility or a major department within a larger hospital, providing a range of non-emergency medical services."
+  },
+  {
+    "type": "medical_ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "inpatient",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "nurses_station",
+        "strength": 1.0,
+        "reason": "Essential for direct patient monitoring and care coordination."
+      },
+      {
+        "type": "clean_utility",
+        "strength": 0.7,
+        "reason": "Convenient access to sterile supplies and medications."
+      },
+      {
+        "type": "dirty_utility",
+        "strength": 0.7,
+        "reason": "Safe and efficient disposal of medical waste and used linens."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "main_entrance",
+        "reason": "Protects patient privacy and reduces risk of infection from public traffic."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A division of a hospital containing beds for inpatients, typically grouped by medical specialty. Consists of patient rooms, support spaces, and a central nurses' station."
+  },
+  {
+    "type": "operating_theatre",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "scrub_room",
+        "strength": 1.0,
+        "reason": "Required for surgical team to perform sterile hand washing immediately before entry."
+      },
+      {
+        "type": "recovery_room",
+        "strength": 1.0,
+        "reason": "Essential for immediate post-operative patient monitoring and care."
+      },
+      {
+        "type": "sterile_storage",
+        "strength": 0.7,
+        "reason": "Quick access to sterile instruments and supplies during procedures."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "public_corridor",
+        "reason": "Maintaining a sterile environment is paramount; access must be restricted."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 37.0,
+    "notes": "A highly controlled, sterile environment designed for performing surgical procedures. Requires specialized ventilation (positive pressure), lighting, and finishes."
+  },
+  {
+    "type": "plaster_room",
+    "building_type": "hospital",
+    "zone": "semi-private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "emergency_department",
+        "strength": 0.7,
+        "reason": "Frequently used for acute fracture treatment originating from the ED."
+      },
+      {
+        "type": "orthopedics_clinic",
+        "strength": 0.7,
+        "reason": "Directly supports the function of an outpatient orthopedic clinic."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "operating_theatre",
+        "reason": "Plaster dust creates airborne particulates that compromise sterile environments."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 15.0,
+    "notes": "A specialized room equipped for the application and removal of orthopedic casts. Requires durable, easily cleanable surfaces and special dust extraction ventilation."
+  },
+  {
+    "type": "radiology",
+    "building_type": "hospital",
+    "zone": "semi-private",
+    "group": "diagnostic",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "waiting_area",
+        "strength": 0.7,
+        "reason": "Manages flow of outpatients scheduled for imaging."
+      },
+      {
+        "type": "emergency_department",
+        "strength": 0.7,
+        "reason": "Provides rapid access for urgent imaging needs from the ED."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The department responsible for medical imaging using techniques like X-rays, CT scans, MRI, and ultrasound. Comprises multiple specialized, often shielded, rooms."
+  },
+  {
+    "type": "short_stay_ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "inpatient",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "emergency_department",
+        "strength": 0.7,
+        "reason": "Facilitates efficient transfer of patients admitted from the ED for observation."
+      },
+      {
+        "type": "discharge_lounge",
+        "strength": 0.5,
+        "reason": "Streamlines the patient discharge process and frees up beds more quickly."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "long_term_care_ward",
+        "reason": "Patient populations have different care models, acuity levels, and flow."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An inpatient unit designed for patients with a planned, brief hospital stay (typically under 72 hours), often for observation or recovery from minor procedures."
+  },
+  {
+    "type": "surgical_operating_theatre",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "treatment",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "scrub_room",
+        "strength": 1.0,
+        "reason": "Required for surgical team to perform sterile hand washing immediately before entry."
+      },
+      {
+        "type": "recovery_room",
+        "strength": 1.0,
+        "reason": "Essential for immediate post-operative patient monitoring and care."
+      },
+      {
+        "type": "sterile_storage",
+        "strength": 0.7,
+        "reason": "Quick access to sterile instruments and supplies during procedures."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "public_corridor",
+        "reason": "Maintaining a sterile environment is paramount; access must be restricted."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 37.0,
+    "notes": "A highly controlled, sterile environment designed for performing surgical procedures. Functionally identical to an operating theatre."
+  },
+  {
+    "type": "surgical_unit",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "inpatient",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "operating_theatre",
+        "strength": 0.7,
+        "reason": "Allows for efficient transfer of pre- and post-operative patients."
+      },
+      {
+        "type": "intensive_care_unit",
+        "strength": 0.5,
+        "reason": "Proximity for patients requiring critical post-surgical care."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "maternity_ward",
+        "reason": "Separates different patient populations to improve infection control and tailor care environments."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A specialized inpatient ward for the care of patients before and after surgery. Includes patient rooms and dedicated clinical support spaces."
+  },
+  {
+    "type": "x_ray_room",
+    "building_type": "hospital",
+    "zone": "semi-private",
+    "group": "diagnostic",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "control_room",
+        "strength": 1.0,
+        "reason": "The technician must operate the equipment from a shielded control room."
+      },
+      {
+        "type": "changing_cubicle",
+        "strength": 0.7,
+        "reason": "Provides privacy for patients who need to change into a gown."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 18.0,
+    "notes": "A room with radiation-shielded walls, floor, ceiling, and doors, housing X-ray imaging equipment."
+  },
+  {
+    "type": "garage",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "parking",
+    "floor": "basement",
+    "adjacent_to": [
+      {
+        "type": "lobby",
+        "strength": 0.5,
+        "reason": "Provides secure and convenient access for guests via elevators or stairs."
+      },
+      {
+        "type": "service_elevator",
+        "strength": 0.5,
+        "reason": "Allows for efficient movement of luggage and staff."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Prevents noise, fumes, and vibration from disturbing guests."
+      },
+      {
+        "type": "restaurant",
+        "reason": "Prevents fumes and noise from impacting the dining experience."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An enclosed or underground structure for parking guest and staff vehicles. Requires specific fire safety and ventilation systems."
+  },
+  {
+    "type": "hotel_lobby",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "reception_desk",
+        "strength": 1.0,
+        "reason": "The primary function of the lobby is to house the check-in and guest services."
+      },
+      {
+        "type": "lounge",
+        "strength": 0.7,
+        "reason": "Provides a comfortable waiting and social space for guests."
+      },
+      {
+        "type": "main_entrance",
+        "strength": 1.0,
+        "reason": "The lobby is the main interior space directly accessible from the main entrance."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Separates public areas from back-of-house noise, odors, and service traffic."
+      },
+      {
+        "type": "laundry_room",
+        "reason": "Prevents noise, heat, and service traffic from impacting the guest experience."
+      }
+    ],
+    "open_to": [
+      "lounge",
+      "bar",
+      "main_entrance"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The primary public space upon entering a hotel, containing the reception desk, seating areas (lounge), concierge, and access to elevators and other amenities."
+  },
+  {
+    "type": "main_restaurant",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "dining",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Direct adjacency is essential for efficient and timely food service."
+      },
+      {
+        "type": "hotel_lobby",
+        "strength": 0.7,
+        "reason": "High visibility and accessibility from the lobby attracts guests."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Acoustic separation is needed to prevent dining noise and kitchen odors from disturbing guests."
+      },
+      {
+        "type": "laundry_room",
+        "reason": "Separation from service areas prevents noise and odors from impacting the dining experience."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The principal restaurant in a hotel, often serving breakfast, lunch, and dinner, and typically the largest dining venue on the property."
+  },
+  {
+    "type": "petrol_station",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "ancillary",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "parking_area",
+        "strength": 0.7,
+        "reason": "Primary function requires direct and easy vehicle access."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Significant separation is required for safety (fire risk), noise, and fumes."
+      },
+      {
+        "type": "restaurant",
+        "reason": "Separation is required for safety and to prevent fumes from impacting diners."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A facility for refueling vehicles, typically located on the periphery of a large hotel or resort property as a separate structure. Not a room within the main hotel building."
+  },
+  {
+    "type": "restaurant",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "dining",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Direct adjacency is essential for efficient food service."
+      },
+      {
+        "type": "bar",
+        "strength": 0.5,
+        "reason": "Provides a complementary service for pre- or post-dinner drinks."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "guest_room",
+        "reason": "Acoustic separation is needed to prevent dining noise from disturbing guests."
+      },
+      {
+        "type": "laundry_room",
+        "reason": "Separation from service areas prevents noise and odors from impacting the dining experience."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A space where food and drink are served to guests. Can be the main restaurant or a smaller, specialty dining venue within the hotel."
+  },
+  {
+    "type": "check_off_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "logistics",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "production_area",
+        "strength": 0.7,
+        "reason": "Positioned at the end of the production line for final inspection."
+      },
+      {
+        "type": "dispatch_area",
+        "strength": 0.7,
+        "reason": "Goods are checked and tallied immediately before being loaded for dispatch."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separates administrative areas from the noise and activity of logistics operations."
+      }
+    ],
+    "open_to": [
+      "production_area",
+      "storage_area"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A designated space where finished products or components are inspected, counted, and signed off before moving to storage or dispatch."
+  },
+  {
+    "type": "circulation_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Spaces primarily used for the movement of people, goods, and equipment, such as corridors, aisles, and forklift routes. Must be designed for safety and efficiency."
+  },
+  {
+    "type": "collecting_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "logistics",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "production_area",
+        "strength": 0.7,
+        "reason": "Collects and consolidates output from one or more production lines."
+      },
+      {
+        "type": "sorting_area",
+        "strength": 0.5,
+        "reason": "Often the next step in the process after collection."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separates administrative areas from the noise and activity of production floor operations."
+      }
+    ],
+    "open_to": [
+      "production_area"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A space where raw materials, work-in-progress, or finished goods are gathered and consolidated before the next stage of processing, storage, or dispatch."
+  },
+  {
+    "type": "dairy",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "production",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "cold_storage",
+        "strength": 1.0,
+        "reason": "Essential for preserving raw milk and finished dairy products."
+      },
+      {
+        "type": "receiving_bay",
+        "strength": 0.7,
+        "reason": "Allows for the efficient and hygienic intake of raw milk from tankers."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "fuel_store",
+        "reason": "High risk of contamination and fire hazard."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A specialized, hygienic production area for processing milk and creating dairy products. Requires specific temperature controls, drainage, and easily sanitized surfaces."
+  },
+  {
+    "type": "fuel_store",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "production_area",
+        "reason": "Critical for fire safety and prevention of contamination."
+      },
+      {
+        "type": "office",
+        "reason": "Separates personnel from hazardous materials."
+      },
+      {
+        "type": "kitchen",
+        "reason": "Prevents ignition sources from being near flammable materials."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A secure, often detached or specially contained and bunded, area for the storage of flammable fuels. Subject to strict safety and environmental regulations."
+  },
+  {
+    "type": "library",
+    "building_type": "industrial",
+    "zone": "semi-private",
+    "group": "support",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "office",
+        "strength": 0.5,
+        "reason": "Provides a quiet research space for technical and administrative staff."
+      },
+      {
+        "type": "seminar_room",
+        "strength": 0.5,
+        "reason": "Serves as a resource for training and development activities."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "production_area",
+        "reason": "Requires a quiet environment, free from industrial noise, dust, and vibration."
+      },
+      {
+        "type": "plant_room",
+        "reason": "Requires a quiet environment, free from mechanical noise and vibration."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room for storing and accessing technical documents, manuals, standards, and other reference materials. Requires a controlled, quiet environment."
+  },
+  {
+    "type": "office",
+    "building_type": "industrial",
+    "zone": "semi-private",
+    "group": "administrative",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "reception",
+        "strength": 0.5,
+        "reason": "Forms the administrative hub of the facility."
+      },
+      {
+        "type": "meeting_room",
+        "strength": 0.5,
+        "reason": "Provides necessary support function for office-based work."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "production_area",
+        "reason": "Separation is critical for health and safety, and to provide a suitable environment for administrative work (low noise, clean air)."
+      },
+      {
+        "type": "plant_room",
+        "reason": "Acoustic separation from noisy mechanical equipment is essential."
+      },
+      {
+        "type": "fuel_store",
+        "reason": "Separates personnel from hazardous materials for safety."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Space dedicated to administrative, management, and clerical tasks, typically physically and environmentally separated from the main industrial processes."
+  },
+  {
+    "type": "plant_room",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "plant",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "High levels of noise, heat, and vibration are disruptive to workspaces."
+      },
+      {
+        "type": "staff_room",
+        "reason": "Acoustic and thermal separation is required for staff amenity areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room dedicated to housing mechanical, electrical, and plumbing (MEP) equipment that serves the building or specific industrial processes."
+  },
+  {
+    "type": "preparation_room",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "production",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "raw_material_storage",
+        "strength": 0.7,
+        "reason": "Minimizes travel distance for raw materials, improving efficiency."
+      },
+      {
+        "type": "production_area",
+        "strength": 1.0,
+        "reason": "Prepared materials must feed directly into the main production line to maintain workflow."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separates administrative areas from process-related dust, noise, and activity."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A space where raw materials are prepared, measured, mixed, or otherwise processed before entering the main production line."
+  },
+  {
+    "type": "production_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "production",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "preparation_room",
+        "strength": 0.7,
+        "reason": "Receives prepared materials to begin the production process."
+      },
+      {
+        "type": "storage_area",
+        "strength": 0.7,
+        "reason": "Allows finished goods to be moved efficiently to storage."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separation is critical for health and safety, and to mitigate noise, dust, and fumes."
+      },
+      {
+        "type": "staff_room",
+        "reason": "Provides a clean, quiet, and safe environment for staff breaks, away from production hazards."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The primary area within an industrial facility where the main manufacturing, processing, or assembly operations take place."
+  },
+  {
+    "type": "seminar_room",
+    "building_type": "industrial",
+    "zone": "semi-private",
+    "group": "support",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "office",
+        "strength": 0.5,
+        "reason": "Convenient for staff attending meetings or training."
+      },
+      {
+        "type": "staff_room",
+        "strength": 0.3,
+        "reason": "Easy access to break facilities before or after sessions."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "production_area",
+        "reason": "Requires a quiet environment for communication, free from industrial noise and disruption."
+      },
+      {
+        "type": "plant_room",
+        "reason": "Acoustic separation from noisy mechanical equipment is essential."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room equipped for presentations, training sessions, and large meetings, typically located within the administrative block of the facility."
+  },
+  {
+    "type": "staff_room",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "amenity",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lockers",
+        "strength": 0.5,
+        "reason": "Provides convenient and secure personal storage for staff."
+      },
+      {
+        "type": "ablutions_area",
+        "strength": 0.5,
+        "reason": "Easy access to wash facilities before and after breaks."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "production_area",
+        "reason": "Must provide a quiet, clean, and safe break from the work environment."
+      },
+      {
+        "type": "plant_room",
+        "reason": "Acoustic and thermal separation is required for staff comfort and safety."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A designated room for employees to rest, eat, and socialize during breaks. Also known as a break room or canteen."
+  },
+  {
+    "type": "storage",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "production_area",
+        "strength": 0.5,
+        "reason": "Convenient for storing raw materials or finished goods."
+      },
+      {
+        "type": "loading_bay",
+        "strength": 0.5,
+        "reason": "Facilitates easy movement of goods in and out of the facility."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separates administrative areas from the activity, dust, and potential hazards of storage areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A general-purpose area for storing materials, equipment, or products. Can be specialized (e.g., cold storage, hazardous material storage, racking)."
+  },
+  {
+    "type": "storage_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "production_area",
+        "strength": 0.5,
+        "reason": "Convenient for storing raw materials or finished goods."
+      },
+      {
+        "type": "loading_bay",
+        "strength": 0.5,
+        "reason": "Facilitates easy movement of goods in and out of the facility."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "office",
+        "reason": "Separates administrative areas from the activity, dust, and potential hazards of storage areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A general-purpose area for storing materials, equipment, or products. Functionally identical to storage."
+  },
+  {
+    "type": "hallway",
+    "building_type": "library",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A corridor or passage providing access to various rooms or areas within the library, such as reading rooms, offices, and restrooms."
+  },
+  {
+    "type": "cloakroom",
+    "building_type": "office",
+    "zone": "public",
+    "group": "amenity",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "Convenient for visitors and staff to store outerwear upon entry and exit."
+      },
+      {
+        "type": "reception",
+        "strength": 0.5,
+        "reason": "Allows for supervision or management by reception staff if required."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room for storing outerwear, bags, and other personal items. May sometimes include toilet facilities."
+  },
+  {
+    "type": "main_entrance",
+    "building_type": "office",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "reception",
+        "strength": 1.0,
+        "reason": "The reception area controls access and is the first point of contact inside the entrance."
+      },
+      {
+        "type": "lobby",
+        "strength": 1.0,
+        "reason": "The lobby is the spatial volume immediately inside the main entrance."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "private_office",
+        "reason": "Maintains acoustic and visual privacy for occupants."
+      },
+      {
+        "type": "toilet",
+        "reason": "Maintains privacy and avoids locating service areas at the primary public interface."
+      }
+    ],
+    "open_to": [
+      "lobby"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The principal public entrance to the office building, leading into the lobby or reception area and setting the first impression of the company."
+  },
+  {
+    "type": "toilet",
+    "building_type": "office",
+    "zone": "service",
+    "group": "hygiene",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Maintains hygiene standards and prevents cross-contamination."
+      },
+      {
+        "type": "canteen",
+        "reason": "Separates food service areas from toilets for hygiene and to avoid unpleasant odors."
+      },
+      {
+        "type": "main_entrance",
+        "reason": "Maintains a professional appearance and avoids placing service areas at the primary public interface."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1.2,
+    "notes": "A room containing a toilet and handwashing facilities for staff and visitors. Also known as a restroom or washroom."
+  },
+  {
+    "type": "waiting_area",
+    "building_type": "office",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "reception",
+        "strength": 1.0,
+        "reason": "Visitors are managed by and wait within sight of reception staff."
+      },
+      {
+        "type": "main_entrance",
+        "strength": 0.7,
+        "reason": "Located near the point of arrival for visitor convenience."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "private_office",
+        "reason": "Maintains acoustic privacy for staff and prevents disruption."
+      },
+      {
+        "type": "workstation_area",
+        "reason": "Maintains acoustic privacy for staff and prevents disruption from visitor traffic and conversation."
+      }
+    ],
+    "open_to": [
+      "reception",
+      "lobby"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A designated area with seating for visitors waiting for appointments, typically located near the reception desk."
+  },
+  {
+    "type": "access_balcony",
+    "building_type": "residential",
+    "zone": "semi-public",
+    "group": "circulation",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "dwelling_unit_entrance",
+        "strength": 1.0,
+        "reason": "Its primary function is to provide external access to the front doors of multiple dwellings."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An exterior walkway on an upper floor of a multi-unit residential building that serves as the primary entrance route to individual apartments or flats."
+  },
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bathroom",
+        "strength": 0.5,
+        "reason": "Convenience, especially for en-suite configurations."
+      },
+      {
+        "type": "closet",
+        "strength": 0.7,
+        "reason": "Essential for clothing storage."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Acoustic separation is required to create a quiet space for rest."
+      },
+      {
+        "type": "kitchen",
+        "reason": "Prevents noise and cooking odors from disturbing rest."
+      },
+      {
+        "type": "garage",
+        "reason": "Prevents noise and vehicle fumes from entering the sleeping area."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 7.0,
+    "notes": "A private room intended primarily for sleeping. Should be located in a quiet part of the dwelling."
+  },
+  {
+    "type": "corridor",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An enclosed passageway connecting different rooms within a dwelling unit or on a common floor of an apartment building."
+  },
+  {
+    "type": "dwelling_unit",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "living",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A self-contained suite of rooms, including cooking and sanitation facilities, designed for use as a private residence. Also known as an apartment, flat, or house."
+  },
+  {
+    "type": "food_storage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Essential for convenient access to ingredients during food preparation."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "hot_water_cylinder_cupboard",
+        "reason": "Heat and moisture are detrimental to the preservation of food."
+      },
+      {
+        "type": "bathroom",
+        "reason": "Moisture and hygiene considerations make this an unsuitable adjacency."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A dedicated space, such as a pantry or larder, for storing non-perishable food items. Should be cool, dry, and dark for optimal preservation."
+  },
+  {
+    "type": "hallway",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "An enclosed passageway connecting different rooms within a dwelling unit. Functionally identical to a corridor."
+  },
+  {
+    "type": "hot_water_cylinder_cupboard",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "food_storage",
+        "reason": "Heat emitted from the cylinder will spoil food."
+      },
+      {
+        "type": "bedroom",
+        "reason": "Potential for noise from the heating element and risk of water damage from leaks."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A small closet or cupboard designed to house a hot water cylinder/heater. Often used for airing clothes due to the warmth."
+  },
+  {
+    "type": "laundry_area",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "utility_room",
+        "strength": 0.7,
+        "reason": "Laundry facilities are a primary function of a utility room."
+      },
+      {
+        "type": "kitchen",
+        "strength": 0.3,
+        "reason": "Allows for shared plumbing and can be convenient in smaller dwellings."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Noise and vibration from appliances are disruptive to social spaces."
+      },
+      {
+        "type": "bedroom",
+        "reason": "Noise and vibration from appliances are disruptive to sleeping areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A dedicated space or room equipped with a washing machine and often a dryer. Requires water supply, drainage, and external ventilation for the dryer."
+  },
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "dining_area",
+        "strength": 0.7,
+        "reason": "Frequently combined in an open-plan layout to create a large, flexible social space."
+      },
+      {
+        "type": "hallway",
+        "strength": 0.5,
+        "reason": "Provides primary access to the living room from other parts of the dwelling."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "Acoustic separation is strongly preferred to maintain the privacy and quiet of sleeping areas."
+      }
+    ],
+    "open_to": [
+      "dining_area",
+      "hallway",
+      "kitchen"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 12.0,
+    "notes": "The primary room in a dwelling for relaxing and entertaining guests. Also known as a sitting room or lounge."
+  },
+  {
+    "type": "lobby",
+    "building_type": "residential",
+    "zone": "semi-public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 1.0,
+        "reason": "The lobby is the space immediately inside the main entrance of the building."
+      },
+      {
+        "type": "mail_room",
+        "strength": 0.7,
+        "reason": "Provides a convenient and secure location for residents to collect mail."
+      },
+      {
+        "type": "elevator",
+        "strength": 0.7,
+        "reason": "Provides the primary means of vertical circulation from the entrance."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dwelling_unit",
+        "reason": "Acoustic privacy for ground floor units is important; direct adjacency to the high-traffic lobby should be avoided."
+      }
+    ],
+    "open_to": [
+      "main_entrance"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "The common entrance hall of a multi-unit residential building, providing access to elevators, stairs, and mailboxes."
+  },
+  {
+    "type": "pantry",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Direct and convenient access from the kitchen is essential for its function."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "hot_water_cylinder_cupboard",
+        "reason": "Heat emitted from the cylinder is detrimental to food preservation."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A walk-in closet or small room, typically adjacent to the kitchen, used for storing food, provisions, and sometimes dishes."
+  },
+  {
+    "type": "refuse_storage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "service_entrance",
+        "strength": 0.5,
+        "reason": "Allows for easy access for waste collection without passing through residential areas."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dwelling_unit_entrance",
+        "reason": "Prevents odors, pests, and unsightly views from affecting residents' entrances."
+      },
+      {
+        "type": "kitchen",
+        "reason": "Maintains hygiene and prevents pests and odors from entering food preparation areas."
+      },
+      {
+        "type": "living_room",
+        "reason": "Prevents odors and unsightly views from affecting social spaces."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A designated, enclosed, and well-ventilated area for the storage of household waste and recycling bins before collection."
+  },
+  {
+    "type": "scullery",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Functions as a secondary, 'wet' work area directly supporting the main kitchen."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Keeps the mess, noise, and clutter of dishwashing away from social areas."
+      },
+      {
+        "type": "dining_room",
+        "reason": "Keeps the mess, noise, and clutter of dishwashing away from formal dining areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A small room or area, adjoining a kitchen, where dishwashing and other messy food preparation tasks are done."
+  },
+  {
+    "type": "tea_kitchen",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A small, simplified kitchen or area for preparing drinks and light snacks, often found in a studio apartment, guesthouse, or as a secondary kitchen in a large home (e.g., in a master suite or media room)."
+  },
+  {
+    "type": "toilet",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "hygiene",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Separation is required for hygiene and to comply with building regulations in many jurisdictions."
+      },
+      {
+        "type": "dining_room",
+        "reason": "Social norms and hygiene dictate that toilets should not open directly into dining areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 1.0,
+    "notes": "A room containing a toilet, and often a small sink. Also known as a powder room or WC, typically for guest use."
+  },
+  {
+    "type": "utility_room",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 0.5,
+        "reason": "Convenient location for shared plumbing and as an extension of the service zone."
+      },
+      {
+        "type": "garage",
+        "strength": 0.3,
+        "reason": "Often serves as a functional transition space or 'mudroom' from the garage into the house."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "Noise from appliances (washer, dryer, boiler) is disruptive to social spaces."
+      },
+      {
+        "type": "bedroom",
+        "reason": "Noise from appliances is disruptive to sleeping areas."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room intended for housing appliances such as a washing machine, dryer, freezer, and boiler, as well as providing general storage and workspace."
+  },
+  {
+    "type": "bar",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "restaurant",
+        "strength": 0.7,
+        "reason": "Often a complementary function, providing a waiting area and pre/post-dinner drinks."
+      },
+      {
+        "type": "lounge_area",
+        "strength": 0.7,
+        "reason": "Provides dedicated seating for bar patrons."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "kitchen_storage",
+        "reason": "Maintains the separation between front-of-house customer areas and back-of-house service areas."
+      }
+    ],
+    "open_to": [
+      "restaurant",
+      "lounge_area"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A counter and area where alcoholic and other beverages are prepared and served to customers."
+  },
+  {
+    "type": "hallway",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A corridor or passage providing access to different areas of a retail establishment, such as from the main sales floor to restrooms or fitting rooms."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "retail",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "restaurant",
+        "strength": 1.0,
+        "reason": "Direct adjacency is essential for efficient food service to the dining area."
+      },
+      {
+        "type": "food_storage",
+        "strength": 0.7,
+        "reason": "Provides quick and easy access to ingredients."
+      },
+      {
+        "type": "dishwashing_area",
+        "strength": 0.7,
+        "reason": "Separates clean food preparation from dirty dishwashing operations for hygiene."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "main_sales_floor",
+        "reason": "Separates customers from the noise, heat, odors, and safety hazards of a commercial kitchen."
+      },
+      {
+        "type": "customer_seating",
+        "reason": "Separates customers from the noise, heat, odors, and safety hazards of a commercial kitchen."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A professionally equipped kitchen for the preparation and cooking of food for sale in a restaurant, cafe, or food retail outlet."
+  },
+  {
+    "type": "changing_room",
+    "building_type": "school",
+    "zone": "semi-private",
+    "group": "amenity",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "gymnasium",
+        "strength": 1.0,
+        "reason": "Provides direct access for sports and physical education activities."
+      },
+      {
+        "type": "showers",
+        "strength": 1.0,
+        "reason": "Essential for hygiene after sports activities."
+      },
+      {
+        "type": "toilet",
+        "strength": 0.7,
+        "reason": "Provides convenient access to facilities."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "classroom",
+        "reason": "Prevents noise and disruption from impacting academic areas."
+      },
+      {
+        "type": "library",
+        "reason": "Maintains the quiet environment required for a library."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room equipped with benches and lockers for pupils to change clothes before and after physical education or sports."
+  },
+  {
+    "type": "day_room",
+    "building_type": "school",
+    "zone": "semi-private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "pupil_sleeping_area",
+        "strength": 0.7,
+        "reason": "Provides a dedicated social and relaxation space for boarding pupils, separate from sleeping quarters."
+      },
+      {
+        "type": "kitchenette",
+        "strength": 0.5,
+        "reason": "Allows pupils to prepare snacks and drinks."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "classroom",
+        "reason": "Separates leisure and social activities from formal study areas."
+      },
+      {
+        "type": "library",
+        "reason": "Prevents noise from the social area from disturbing the quiet study environment."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A communal living or recreation room, especially in a boarding school or dormitory, for use during the day."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "school",
+    "zone": "service",
+    "group": "service",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "dining_hall",
+        "strength": 1.0,
+        "reason": "Direct adjacency is essential for efficient food service."
+      },
+      {
+        "type": "servery",
+        "strength": 1.0,
+        "reason": "The servery acts as the critical interface between the kitchen and dining hall."
+      },
+      {
+        "type": "food_storage",
+        "strength": 0.7,
+        "reason": "Provides quick access to bulk ingredients."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "classroom",
+        "reason": "Separates academic areas from the noise, heat, and odors of the kitchen."
+      },
+      {
+        "type": "library",
+        "reason": "Separates the quiet study environment from kitchen noise and odors."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A commercial-scale kitchen for preparing meals for a large number of students and staff."
+  },
+  {
+    "type": "matron_quarters",
+    "building_type": "school",
+    "zone": "private",
+    "group": "residential",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "pupil_sleeping_area",
+        "strength": 0.7,
+        "reason": "Allows the matron to provide close supervision and care to boarding pupils."
+      },
+      {
+        "type": "sick_bay",
+        "strength": 0.5,
+        "reason": "The matron is often responsible for overseeing student health and first aid."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A self-contained apartment or set of rooms within a boarding house for the resident matron, providing both living space and a base for pastoral duties."
+  },
+  {
+    "type": "preparation_room",
+    "building_type": "school",
+    "zone": "private",
+    "group": "support",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "science_laboratory",
+        "strength": 0.7,
+        "reason": "Essential for technicians and teachers to safely prepare experiments and equipment."
+      },
+      {
+        "type": "art_studio",
+        "strength": 0.7,
+        "reason": "Allows for the preparation and storage of art materials and student work."
+      },
+      {
+        "type": "classroom",
+        "strength": 0.5,
+        "reason": "Provides a general space for teachers to prepare lesson materials."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room, often adjoining a specialized classroom like a lab or art studio, where teachers and technicians prepare materials for lessons."
+  },
+  {
+    "type": "projection_room",
+    "building_type": "school",
+    "zone": "service",
+    "group": "support",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "auditorium",
+        "strength": 1.0,
+        "reason": "Must have a direct, clear, and correctly angled line of sight to the screen in the auditorium."
+      },
+      {
+        "type": "lecture_hall",
+        "strength": 1.0,
+        "reason": "Serves the primary presentation space it is attached to."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A small, soundproofed room, typically at the back of an auditorium or lecture hall, that houses audio-visual projection and control equipment."
+  },
+  {
+    "type": "pupil_sleeping_area",
+    "building_type": "school",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "ablutions_area",
+        "strength": 0.7,
+        "reason": "Provides essential and convenient access to toilets, sinks, and showers."
+      },
+      {
+        "type": "day_room",
+        "strength": 0.5,
+        "reason": "Provides a nearby social space, separating sleep and leisure activities."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dining_hall",
+        "reason": "Separates sleeping quarters from the noise and activity of communal dining."
+      },
+      {
+        "type": "gymnasium",
+        "reason": "Separates sleeping quarters from the noise and activity of sports facilities."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room or area in a boarding school designated for pupils to sleep, ranging from individual rooms to large dormitories."
+  },
+  {
+    "type": "servery",
+    "building_type": "school",
+    "zone": "service",
+    "group": "service",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Must have a direct connection to receive cooked food from the kitchen."
+      },
+      {
+        "type": "dining_hall",
+        "strength": 1.0,
+        "reason": "Must have a direct connection to serve food to pupils in the dining area."
+      }
+    ],
+    "avoid": [],
+    "open_to": [
+      "dining_hall"
+    ],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A counter or area that acts as a buffer between the kitchen and dining hall, where food is plated and served to students, typically in a cafeteria line."
+  },
+  {
+    "type": "sleeping_quarters",
+    "building_type": "school",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "ablutions_area",
+        "strength": 0.7,
+        "reason": "Provides essential and convenient access to toilets, sinks, and showers."
+      },
+      {
+        "type": "day_room",
+        "strength": 0.5,
+        "reason": "Provides a nearby social space, separating sleep and leisure activities."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dining_hall",
+        "reason": "Separates sleeping quarters from the noise and activity of communal dining."
+      },
+      {
+        "type": "gymnasium",
+        "reason": "Separates sleeping quarters from the noise and activity of sports facilities."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A general term for the residential part of a boarding school where pupils sleep. Functionally identical to pupil_sleeping_area."
+  },
+  {
+    "type": "storage",
+    "building_type": "school",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "A room or area used for storing educational equipment, supplies, furniture, or records."
+  },
+  {
+    "type": "studio",
+    "building_type": "school",
+    "zone": "semi-private",
+    "group": "educational",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "storage",
+        "strength": 0.7,
+        "reason": "Essential for storing materials and equipment (e.g., art supplies, instruments, props)."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "library",
+        "reason": "Activities in studios (art, music, drama) can be noisy and disruptive to a quiet study environment."
+      },
+      {
+        "type": "quiet_study_area",
+        "reason": "Activities in studios can be noisy and disruptive."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A specialized room designed for practical subjects like art, music, dance, or drama, often requiring specific acoustics, lighting, ventilation, or floor surfaces."
+  },
+  {
+    "type": "toilet",
+    "building_type": "school",
+    "zone": "service",
+    "group": "hygiene",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Maintains hygiene standards and prevents cross-contamination."
+      },
+      {
+        "type": "dining_hall",
+        "reason": "Separates food service areas from toilets for hygiene and to avoid unpleasant odors."
+      },
+      {
+        "type": "library",
+        "reason": "Prevents noise and traffic from disrupting a quiet study environment."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A room or block of rooms containing toilets and handwashing facilities for pupil use, designed for high traffic and durability."
+  },
+  {
+    "type": "workshop",
+    "building_type": "school",
+    "zone": "semi-private",
+    "group": "educational",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "storage",
+        "strength": 0.7,
+        "reason": "Provides secure and convenient storage for tools, machinery, and raw materials."
+      },
+      {
+        "type": "preparation_room",
+        "strength": 0.5,
+        "reason": "Allows for the preparation of materials (e.g., cutting timber to size) before pupils begin project work."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "library",
+        "reason": "Workshops generate high levels of noise, dust, and vibration that are incompatible with a quiet study area."
+      },
+      {
+        "type": "classroom",
+        "reason": "High levels of noise and dust require separation from general teaching spaces."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "A specialized room equipped with tools and machinery for teaching practical skills such as woodwork, metalwork, or engineering. Requires robust ventilation and dust extraction."
+  }
+]

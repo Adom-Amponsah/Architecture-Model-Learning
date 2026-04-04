@@ -1,0 +1,30 @@
+[
+  {
+    "type": "bedded_pen",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 3.0,
+    "notes": "Bedded pens should be at least 3000 wide."
+  },
+  {
+    "type": "water_drinker",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "In general 1 drinker/6 pigs required."
+  }
+]

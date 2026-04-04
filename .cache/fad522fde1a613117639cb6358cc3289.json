@@ -1,0 +1,84 @@
+[
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 0.95,
+    "notes": "View from living room with 1 window low enough to see out when seated."
+  },
+  {
+    "type": "common_room",
+    "building_type": "residential",
+    "zone": "semi_public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "wc",
+        "strength": 1.0,
+        "reason": "Provide near common room 1 wc and hand basin."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0.95,
+    "notes": "Common room provided for self-contained dwellings may include sitting room, tv room, hobbies room or workshop."
+  },
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Separate bedroom rather than efficiency design."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "cooking",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Provide working surfaces both sides sink and cooker. Max height working surfaces 850mm."
+  },
+  {
+    "type": "guest_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "common_room",
+        "strength": 1.0,
+        "reason": "Should be placed close to communal area."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Preferable to provide room for visits from family in self-contained dwellings."
+  }
+]

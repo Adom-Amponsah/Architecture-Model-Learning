@@ -1,0 +1,106 @@
+[
+  {
+    "type": "delivery_suite",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "operating_theatre",
+        "strength": 1.0,
+        "reason": "trend to set delivery suite alongside surgery suite or integrate with it"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 28,
+    "notes": "All delivery rooms require pleasant daylit environment with privacy, good lighting for suturing, sound attenuation, anti-static precautions, medical gas, oxygen and vacuum outlets, and mechanical ventilation with humidity and cooling installations."
+  },
+  {
+    "type": "normal_delivery_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 15,
+    "notes": "2 of these should be quiet with blackout equipment."
+  },
+  {
+    "type": "abnormal_delivery_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 24,
+    "notes": "Includes scrub area of 1.5 m2."
+  },
+  {
+    "type": "assessment_area",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "20% beds should be in 1-bed wards (13 m2) with oxygen outlet at bedhead, remaining 80% in multi-bed bays (9.5 m2/bed) with oxygen outlet to each pair of beds."
+  },
+  {
+    "type": "mother_child_rm",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 16.32,
+    "notes": "Must include a window with curtains or blinds."
+  },
+  {
+    "type": "milk_kitchen",
+    "building_type": "hospital",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 14,
+    "notes": "Provides for heated baby feeds and baby bottle washing."
+  },
+  {
+    "type": "long_stay_ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Must be sited near public transport for easy visiting by relatives."
+  }
+]

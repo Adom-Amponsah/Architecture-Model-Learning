@@ -1,0 +1,55 @@
+[
+  {
+    "type": "entrance",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "dense planting",
+        "reason": "Avoid dense planting round entrances and ground floor windows."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Access routes and entrances should never be dark or concealed."
+  },
+  {
+    "type": "garden",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "All family houses require some kind of related open space \u2014 whether garden, patio, or balcony."
+  },
+  {
+    "type": "living_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "garden",
+        "strength": 0.5,
+        "reason": "Advantage if private garden can open out of living space."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Enclosed garden enhances privacy."
+  }
+]

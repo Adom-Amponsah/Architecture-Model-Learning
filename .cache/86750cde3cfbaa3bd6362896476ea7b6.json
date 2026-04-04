@@ -1,0 +1,30 @@
+[
+  {
+    "type": "workshop",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "manufacturing",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Each building contains several tenancies divided by fire walls."
+  },
+  {
+    "type": "office",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "administrative",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "All offices naturally ventilated."
+  }
+]

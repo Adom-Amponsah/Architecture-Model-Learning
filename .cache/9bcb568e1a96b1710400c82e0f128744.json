@@ -1,0 +1,36 @@
+[
+  {
+    "type": "stadium",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "traffic arteries",
+        "strength": 1.0,
+        "reason": "Stadia should be near traffic arteries, accessible by road and rail."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Calculate widths of passages and stairs according to the number of spectators leaving the stadium."
+  },
+  {
+    "type": "sports_hall",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 265.2,
+    "notes": "Required mm space allowed for each sport takes into account necessary run-out or safety margins, team bench and officials' space round playing space."
+  }
+]

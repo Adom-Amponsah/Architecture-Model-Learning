@@ -1,0 +1,16 @@
+[
+  {
+    "type": "workplace",
+    "building_type": "general",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "When side-lit room deep enough for work requiring illuminance 500 lx to be carried out at distance from window greater than height of window head above working plane, electric light required for more than 15% of working year as daylight factor will probably be less than 10%."
+  }
+]

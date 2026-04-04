@@ -1,0 +1,69 @@
+[
+  {
+    "type": "chemist",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "dispensary",
+        "strength": 1.0,
+        "reason": "Dispensary of paramount importance; must allow undisturbed work with good view over drug shelves."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "other_basement_rooms",
+        "reason": "Med supply basement must not be connected with other basement rooms."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Dispensary must be well ventilated with tr ceilings, acid-resistant table tops and floor coverings and washable wall surfaces."
+  },
+  {
+    "type": "self_service_store",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Width of aisles 2200\u20142500."
+  },
+  {
+    "type": "supermarket",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 10000,
+    "notes": "Aisles must be designed for palleted trucks, with 1800\u20143500 between racking."
+  },
+  {
+    "type": "hypermarket",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 10000,
+    "notes": "Up to 50% gross area for warehousing, cold storage, food preparation, offices and staff."
+  }
+]

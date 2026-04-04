@@ -1,0 +1,27 @@
+[
+  {
+    "type": "private_garage",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "house",
+        "strength": 0.5,
+        "reason": "Garage should be close to house entrance, though not necessarily front door, with easy access."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "basement",
+        "reason": "Garages have been placed in basement, sometimes under conservatory or similar annex to house \u2014(1). Should be avoided if possible; should not be used in areas which have freezing weather."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 40,
+    "notes": "Garage should be away from living room and bedrooms, accessible from kitchen and side or service entrance."
+  }
+]

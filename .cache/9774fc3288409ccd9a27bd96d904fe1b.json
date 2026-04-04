@@ -1,0 +1,72 @@
+[
+  {
+    "type": "changing_room",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": 3,
+    "notes": "Height of changing room 2800 mm."
+  },
+  {
+    "type": "cubicle",
+    "building_type": "sports",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 1,
+    "notes": "Size 1000 x 1000\u20141200 mm; gross area of changing room/cubicle 3\u20144 m2."
+  },
+  {
+    "type": "locker_area",
+    "building_type": "sports",
+    "zone": "service",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Locker size: 300 x 500\u2014400 x 600 mm; desirable ratio approx 26%."
+  },
+  {
+    "type": "common_changing_room",
+    "building_type": "sports",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Space required/place 0.5\u20140.8 m2."
+  },
+  {
+    "type": "sauna",
+    "building_type": "sports",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Room temp: undressing 20\u201422\u00b0C; pre-cleanse 24\u201426\u00b0C; cooling (cold water) room 18\u201420\u00b0C."
+  }
+]

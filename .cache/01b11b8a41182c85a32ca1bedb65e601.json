@@ -1,0 +1,56 @@
+[
+  {
+    "type": "radiation_therapy",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Must be placed at ground level due to heavy shielding requirements."
+  },
+  {
+    "type": "operating_theatre",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "recovery",
+        "strength": 0.5,
+        "reason": "Delivery suites commonly alongside or integrated with operating theatres."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 28,
+    "notes": "Space for circulation, nursing and medical staff and non-functional building elements such as air-conditioning equipment usually high ratio in this setting."
+  },
+  {
+    "type": "anaesthetic_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "operating_theatre",
+        "strength": 1.0,
+        "reason": "Anaesthetic room must be adjacent to the operating theatre."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "All electrical outlet points in anaesthetic room to be sparkless and hoseproof."
+  }
+]

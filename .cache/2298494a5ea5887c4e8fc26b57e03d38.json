@@ -1,0 +1,82 @@
+[
+  {
+    "type": "milking_parlour",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "collecting_area",
+        "strength": 1.0,
+        "reason": "Cows on their way to milking parlour may see bull."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Dairy must be light and airy: windows one-tenth of floor area; opening windows or ventilators fly-proof; illumination of 100 lx required."
+  },
+  {
+    "type": "collecting_area",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "milking_parlour",
+        "strength": 1.0,
+        "reason": "Cows should enter at farther end so that all movement in 1 direction."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 1.35,
+    "notes": "Space allowance in collecting area should be 1.35 m2/cow, but 1.1 m2 usually adequate with straight herringbone parlours."
+  },
+  {
+    "type": "bull_pen",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "collecting_area",
+        "strength": 1.0,
+        "reason": "Pen can be sited near collecting area."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 20,
+    "notes": "Exercising yard (unroofed) often provided next to bull pen (20\u201435 m2)."
+  },
+  {
+    "type": "calf_creep_pen",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "cow_area",
+        "strength": 1.0,
+        "reason": "Cow areas communicate with calf creep pens by creep gate."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Should be visual contact between cows and calves in creep."
+  }
+]

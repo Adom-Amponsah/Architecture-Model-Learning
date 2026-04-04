@@ -1,0 +1,30 @@
+[
+  {
+    "type": "factory",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "production",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 28,
+    "notes": "Factories should be designed to serve a variety of uses within their life."
+  },
+  {
+    "type": "warehouse",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Structure commensurate with storage demands: structural spans to suit rack spacing and height."
+  }
+]

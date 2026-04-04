@@ -1,0 +1,81 @@
+[
+  {
+    "type": "function_room",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "ante_room",
+        "strength": 1.0,
+        "reason": "ante-rm, preferably approx 1/3rd area of function rm"
+      },
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "should all be capable being serviced from either main kitchen or pantry"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Design considerations include: separate access if rm large; divisible by movable partitions; separate access for guests and service desirable; audio-visual eqp to be provided."
+  },
+  {
+    "type": "bar",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lobby",
+        "strength": 0.5,
+        "reason": "should be planned as comfortable intermediary waiting area between hotel lobby and main restaurant"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "All bars capable of being shut securely during non-opening hours either by grill or shutter at bar counter or by closing rm."
+  },
+  {
+    "type": "cloakroom",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lobby",
+        "strength": 1.0,
+        "reason": "provide cloakrm for main lobby, restaurants, function rm"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Plan cloakrm for large function rm so as ensure easy flow and quick issue of coats."
+  },
+  {
+    "type": "public_toilet",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "number of wc, urinals, wash basins usually determined by local reg."
+  }
+]

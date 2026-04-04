@@ -1,0 +1,83 @@
+[
+  {
+    "type": "accident_and_emergency",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "radiology",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly radiology."
+      },
+      {
+        "type": "surgical",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly surgical."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "A&E need to be on good access roads with drive-in entrances for ambulances, sheltered from wind and rain by covered ways and battle walls."
+  },
+  {
+    "type": "casualty_department",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Casualty dept should have separate entrance, preferably with double set of automatic fail-safe doors."
+  },
+  {
+    "type": "exam_and_treatment_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 10.15,
+    "notes": "Designed to allow for trolley exchange system."
+  },
+  {
+    "type": "resuscitation_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 24.36,
+    "notes": "Must be fully equipped with med gases and be close to entrances."
+  },
+  {
+    "type": "x_ray_room",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Each x-ray rm must be screened from other parts of bldg either by barium plaster or by lead sheeting."
+  }
+]

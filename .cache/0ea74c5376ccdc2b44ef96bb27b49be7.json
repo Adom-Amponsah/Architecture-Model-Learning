@@ -1,0 +1,58 @@
+[
+  {
+    "type": "refectory",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 1.2,
+    "notes": "Circulation of diners should be 1-way only."
+  },
+  {
+    "type": "dormitory",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 3.1,
+    "notes": "Separate dormitories for men and women, with separate access."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Kitchen should be big enough for work in uninterrupted sequence without opposing traffic flows."
+  },
+  {
+    "type": "common_room",
+    "building_type": "hotel",
+    "zone": "semi_public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 18.5,
+    "notes": null
+  }
+]

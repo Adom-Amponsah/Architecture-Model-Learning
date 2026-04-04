@@ -1,0 +1,49 @@
+[
+  {
+    "type": "parking",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "cul-de-sac",
+        "reason": "Cul-de-sac driveways undesirable: should not exceed 6 stalls in length."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Most efficient parking angle 90\u00b0; lesser parking angles not normally used in UK."
+  },
+  {
+    "type": "shop",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 20,
+    "notes": "Shop commonly 20\u201440 m2 depending on retailing activity envisaged."
+  },
+  {
+    "type": "control_counter",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 4.5,
+    "notes": "Control counter area additional 4.5 m2: sited to supervise refuelling area and shop activity."
+  }
+]

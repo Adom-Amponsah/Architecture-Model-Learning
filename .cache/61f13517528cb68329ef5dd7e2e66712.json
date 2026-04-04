@@ -1,0 +1,49 @@
+[
+  {
+    "type": "petrol_station",
+    "building_type": "general",
+    "zone": "service",
+    "group": "commercial",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "variation in level",
+        "reason": "avoid variation in level beyond 1:80 on filling area and tanker discharging pad."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Canopy required to cover all filling positions with approx 3500 projection beyond pumps on both sides."
+  },
+  {
+    "type": "bus_station",
+    "building_type": "general",
+    "zone": "public",
+    "group": "transportation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Bus stops should be under cover."
+  },
+  {
+    "type": "passenger_terminal",
+    "building_type": "general",
+    "zone": "public",
+    "group": "transportation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Planning and design of airport should evolve according to sequence: preliminary study; examine in detail what exists and identify constraints."
+  }
+]

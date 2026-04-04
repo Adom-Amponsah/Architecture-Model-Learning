@@ -1,0 +1,44 @@
+[
+  {
+    "type": "auditorium",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Access to auditorium in stepped seating can be from beneath through vomitory or from rear, each to crossover aisle."
+  },
+  {
+    "type": "projection_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 6,
+    "notes": "Plan staircase and door widths to allow for access of equipment; risers should not exceed 190 treads at least 250."
+  },
+  {
+    "type": "cloakroom",
+    "building_type": "general",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "If provided, cloakrooms should be planned not to obstruct exits or normal circulation."
+  }
+]

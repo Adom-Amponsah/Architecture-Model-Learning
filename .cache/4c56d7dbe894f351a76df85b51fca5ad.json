@@ -1,0 +1,72 @@
+[
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": 11.15,
+    "notes": "Position of bed requires clear space of at least 400 mm, preferably 700 mm beside bed."
+  },
+  {
+    "type": "cupboard",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Cupboards on exterior walls must be well insulated and ventilated to avoid condensation."
+  },
+  {
+    "type": "storage_room",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 5,
+    "notes": "General storage rooms require ventilation and should permit natural lighting."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "cooking",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Space required in or next to kitchen for storing food and cooking equipment."
+  },
+  {
+    "type": "wine_cellar",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Wine cellars should be clean, dark, dry, well ventilated and in a quiet position free from vibration."
+  }
+]

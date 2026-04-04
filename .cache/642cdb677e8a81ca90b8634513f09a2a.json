@@ -1,0 +1,60 @@
+[
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "cooking",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "dining_room",
+        "strength": 1.0,
+        "reason": "Kitchen relates horizontally to dining rm or meal space."
+      },
+      {
+        "type": "bathroom",
+        "strength": 0.5,
+        "reason": "It relates vertically to bathr, wc and other areas requiring water supply and drainage."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "window",
+        "reason": "Cooker should never be placed in front of window."
+      },
+      {
+        "type": "corner",
+        "reason": "Sinks should be kept away from corners."
+      }
+    ],
+    "open_to": [
+      "dining_room"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Sinks require good natural light: best placed under window."
+  },
+  {
+    "type": "dining_room",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Kitchen may be associated with separate but related dining space to become dining-kitchen."
+      }
+    ],
+    "avoid": [],
+    "open_to": [
+      "kitchen"
+    ],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Dining area should be planned in same way as small dining rm."
+  }
+]

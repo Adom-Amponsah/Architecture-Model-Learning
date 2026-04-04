@@ -1,0 +1,58 @@
+[
+  {
+    "type": "bulk_store",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Building usually portal frame, insulated to 0.5 W/m2 \u00b0C with thrust-resistant walls for bulk storage."
+  },
+  {
+    "type": "machinery_shed",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Open-fronted sheds adequate for simple implement storage."
+  },
+  {
+    "type": "workshop",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "maintenance",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Fully enclosed, insulated building equipped with sliding door, water source, electric light and power points."
+  },
+  {
+    "type": "fuel_store",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Fuel stored in separate storage complying with conditions of regulations and codes."
+  }
+]

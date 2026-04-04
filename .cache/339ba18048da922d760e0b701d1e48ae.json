@@ -1,0 +1,56 @@
+[
+  {
+    "type": "corridor",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "flat",
+        "strength": 1.0,
+        "reason": "Every private entrance door opens into corridor with smoke outlets."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Corridor has smoke outlets at each end, and at intervals not exceeding 60 m."
+  },
+  {
+    "type": "flat",
+    "building_type": "general",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "corridor",
+        "strength": 1.0,
+        "reason": "Every storey containing entrance door to flat should be planned to ensure that fire in any 1 dwelling will not obstruct escape of other occupants from building."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Flats entered from corridor: each dwelling has alternative escape route."
+  },
+  {
+    "type": "stairway",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Every stairway serving flat or maisonette more than 2 storeys above ground level should be enclosed and separated from remainder of building by fire walls and self-closing fire doors."
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "type": "lecture_room",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Seating should allow audience to see and hear lecturer; U-shaped seating arrangement is desirable."
+  },
+  {
+    "type": "design_studio",
+    "building_type": "school",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "workshop",
+        "strength": 1.0,
+        "reason": "Should be next to appropriate work or workshop."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Good lighting essential, both natural and artificial."
+  },
+  {
+    "type": "fine_art_studio",
+    "building_type": "school",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Must have good natural daylight with high level windows, equal to at least 25-33% of floor area, with N or E aspect."
+  },
+  {
+    "type": "workshop",
+    "building_type": "school",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Good workshop layout must conform to work flow and safety."
+  },
+  {
+    "type": "practice_room",
+    "building_type": "school",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Should be well insulated against passage of sound from one to another."
+  },
+  {
+    "type": "store",
+    "building_type": "school",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "workshop",
+        "strength": 1.0,
+        "reason": "All storage should be sited next to appropriate workshop."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Consider proper conditions of heat and humidity where these may be detrimental to materials being stored."
+  }
+]

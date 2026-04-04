@@ -1,0 +1,58 @@
+[
+  {
+    "type": "ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 0,
+    "notes": "Max distance from bed to wc 12 m and from nurse working rm to furthest bed approx 20 m."
+  },
+  {
+    "type": "patient_area",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": false,
+    "min_area_m2": 750,
+    "notes": "Floor area must not exceed 750 m2."
+  },
+  {
+    "type": "exit_corridor",
+    "building_type": "hospital",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Exit corridor shall lead to at least 2 approved exits."
+  },
+  {
+    "type": "nurse_station",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 10.0,
+    "notes": "Nurse station area should be designed for efficient observation of patients."
+  }
+]

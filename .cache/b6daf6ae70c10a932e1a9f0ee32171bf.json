@@ -1,0 +1,55 @@
+[
+  {
+    "type": "restaurant",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "main part of restaurant on same level as kitchen"
+      }
+    ],
+    "avoid": [
+      {
+        "type": "changes of level",
+        "reason": "not usually favoured by caterers"
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Ambience an important factor in restaurant design: decoration, lighting should be integral part."
+  },
+  {
+    "type": "self_service_cafeteria",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 1.4,
+    "notes": "Self-service advantageous for snack bars and to overcome staff shortages."
+  },
+  {
+    "type": "drive_in_restaurant",
+    "building_type": "general",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "Dining hall should be separate, with parking space close to drive-in service."
+  }
+]

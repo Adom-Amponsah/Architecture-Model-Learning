@@ -1,0 +1,44 @@
+[
+  {
+    "type": "ambulance_room",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 9.29,
+    "notes": "Should contain: glazed sink with hot and cold running water, table with smooth surface, means of sterilising instruments, adequate supply of suitable dressings, bandages and splints, couch, stretcher, separate room for male and female, qualified nurse always available."
+  },
+  {
+    "type": "changing_area",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0.5,
+    "notes": "Minimum changing area 0.5 m2 per person."
+  },
+  {
+    "type": "washroom",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "UK law requires that adequate and suitable facilities for washing, conveniently accessible, be provided and maintained for use of employed persons in all factories."
+  }
+]

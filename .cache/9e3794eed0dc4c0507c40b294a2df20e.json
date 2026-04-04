@@ -1,0 +1,61 @@
+[
+  {
+    "type": "media_centre",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Multi-purpose spaces equipped with movable or stacking chairs."
+  },
+  {
+    "type": "lecture_theatre",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "preparation_room",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as preparation room."
+      },
+      {
+        "type": "projector_room",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as projector room."
+      },
+      {
+        "type": "workshop",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as workshops."
+      },
+      {
+        "type": "changing_room",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as changing room."
+      },
+      {
+        "type": "studio",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as studios."
+      },
+      {
+        "type": "storage",
+        "strength": 0.5,
+        "reason": "Need for adjoining ancillary spaces such as storage."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": 0.46,
+    "notes": "Shape of lecture theatre becomes more important as size and volume increase."
+  }
+]

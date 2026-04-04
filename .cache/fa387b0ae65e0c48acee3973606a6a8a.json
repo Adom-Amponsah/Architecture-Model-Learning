@@ -1,0 +1,87 @@
+[
+  {
+    "type": "apron",
+    "building_type": "general",
+    "zone": "service",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "runway",
+        "strength": 1.0,
+        "reason": "area between runway/taxiway system and terminal"
+      },
+      {
+        "type": "terminal",
+        "strength": 1.0,
+        "reason": "serves flow of aircraft to and from gates"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "serves flow of aircraft ground handling equipment"
+  },
+  {
+    "type": "terminal",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "apron",
+        "strength": 1.0,
+        "reason": "area between aircraft gate positions and vehicular kerb"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "serves flow of passengers and baggage"
+  },
+  {
+    "type": "baggage_claim",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "terminal",
+        "strength": 1.0,
+        "reason": "located between terminal and apron"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "serves inward (inbound) passengers"
+  },
+  {
+    "type": "ticket_lobby",
+    "building_type": "general",
+    "zone": "public",
+    "group": "circulation",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "security_check",
+        "strength": 1.0,
+        "reason": "passengers process through before boarding"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": null,
+    "requires_ventilation": null,
+    "min_area_m2": null,
+    "notes": "includes ticket processing and baggage check-in"
+  }
+]

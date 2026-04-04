@@ -1,0 +1,96 @@
+[
+  {
+    "type": "bedroom",
+    "building_type": "hotel",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "public_room",
+        "strength": 0.5,
+        "reason": "bedr block adjacent to public rm block: considered to be economical"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "As bedr forms greater proportion of hotel construction key to economical design largely in layout of bedr block."
+  },
+  {
+    "type": "public_room",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bedroom",
+        "strength": 0.5,
+        "reason": "bedr block adjacent to public rm block: considered to be economical"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Many ways in which bedr block may be related to public rm and circulation."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "catering",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "restaurant",
+        "strength": 1.0,
+        "reason": "all catering outlets if possible be on same level as kitchens"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "main kitchen where bulk cooking is undertaken"
+  },
+  {
+    "type": "restaurant",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "catering",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "main restaurant directly related to kitchen"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Restaurant should accommodate all guest at 1 sitting."
+  },
+  {
+    "type": "elevator",
+    "building_type": "hotel",
+    "zone": "circulation",
+    "group": "vertical_movement",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Hotels of more than 2 storeys should be provided with passenger and service elevators."
+  }
+]

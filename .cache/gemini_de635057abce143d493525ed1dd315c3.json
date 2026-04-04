@@ -1,0 +1,1351 @@
+[
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "food_preparation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "dining_room",
+        "strength": 0.7,
+        "reason": "Kitchen relates horizontally to dining rm or meal space."
+      },
+      {
+        "type": "food_storage",
+        "strength": 0.7,
+        "reason": "Kitchen relates horizontally to food sto."
+      },
+      {
+        "type": "scullery",
+        "strength": 0.5,
+        "reason": "Kitchen relates horizontally to scullery and laundry areas."
+      },
+      {
+        "type": "laundry_area",
+        "strength": 0.5,
+        "reason": "Kitchen relates horizontally to scullery and laundry areas."
+      },
+      {
+        "type": "refuse_storage",
+        "strength": 0.5,
+        "reason": "Kitchen relates horizontally to refuse sto or disposal."
+      },
+      {
+        "type": "entrance",
+        "strength": 0.3,
+        "reason": "Kitchen relates horizontally to front door (or tradesmen's entrance)."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "living_room",
+        "reason": "In large houses, the household wing (kitchen, laundry, etc.) is separated from the rest of the house to prevent the spread of noise and cooking smells."
+      },
+      {
+        "type": "bedroom",
+        "reason": "In large houses, the household wing (kitchen, laundry, etc.) is separated from the rest of the house to prevent the spread of noise and cooking smells."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Kitchens best placed towards NE or NW of house. In small houses, should ideally overlook entrance, front door, and children's play area. It relates vertically to bathrooms, WCs, and other areas requiring water supply and drainage. Sinks require good natural light and are best placed under a window. Cooker should not be placed in front of a window."
+  },
+  {
+    "type": "bathroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sanitary",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bedroom",
+        "strength": 0.5,
+        "reason": "for convenience should be close to bedr."
+      },
+      {
+        "type": "wc",
+        "strength": 0.7,
+        "reason": "for ease of installation... should be related to other rm requiring services (above or backing on to wc...)"
+      },
+      {
+        "type": "kitchen",
+        "strength": 0.7,
+        "reason": "for ease of installation... should be related to other rm requiring services (above or backing on to... kitchen...)"
+      },
+      {
+        "type": "utility_room",
+        "strength": 0.7,
+        "reason": "for ease of installation... should be related to other rm requiring services (above or backing on to... utility rm...)"
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Best daylight orientation for bathr SE-NW. Internal wc and bathr are fairly common where economical use of floor area is important."
+  },
+  {
+    "type": "dining_room",
+    "building_type": "residential",
+    "zone": "social",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "direct access from kitchen or pantry essential."
+      },
+      {
+        "type": "pantry",
+        "strength": 1.0,
+        "reason": "direct access from kitchen or pantry essential."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "hall",
+        "reason": "direct access from hall or corridor not necessary."
+      },
+      {
+        "type": "corridor",
+        "reason": "direct access from hall or corridor not necessary."
+      }
+    ],
+    "open_to": [
+      "living_room"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Breakfast area should face E, dining area should face W. Outside dining spaces (verandas, terraces) should lie on the wind-protected sunny side of the house in front of the dining or living room."
+  },
+  {
+    "type": "linen_storage",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "storage",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "hot_water_cylinder_cupboard",
+        "strength": 0.3,
+        "reason": "May be combined with suitably ventilated hot water cylinder cupboard (heater closet)."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "bathroom",
+        "reason": "Must be dry and therefore not entered from bathr or kitchen."
+      },
+      {
+        "type": "kitchen",
+        "reason": "Must be dry and therefore not entered from bathr or kitchen."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Must not be sited against an outside wall unless insulated."
+  },
+  {
+    "type": "common_room_elderly_housing",
+    "building_type": "residential",
+    "zone": "public",
+    "group": "social",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "wc",
+        "strength": 0.7,
+        "reason": "Provide near common rm 1 wc and hand basin, tea kitchen or pantry."
+      },
+      {
+        "type": "tea_kitchen",
+        "strength": 0.7,
+        "reason": "Provide near common rm 1 wc and hand basin, tea kitchen or pantry."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "For grouped flatlets, provide access between all accommodation by enclosed and heated circulation areas."
+  },
+  {
+    "type": "bathroom_disabled",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sanitary",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [
+      "bedroom"
+    ],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "If bathr planned open directly off bedr, a track can be fitted to provide a direct route between bed, bath and wc."
+  },
+  {
+    "type": "stairway_flats",
+    "building_type": "residential",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lobby",
+        "strength": 1.0,
+        "reason": "No dwelling should open directly from such stairway but should be reached through intervening lobby, access balcony or corridor."
+      },
+      {
+        "type": "access_balcony",
+        "strength": 1.0,
+        "reason": "No dwelling should open directly from such stairway but should be reached through intervening lobby, access balcony or corridor."
+      },
+      {
+        "type": "corridor",
+        "strength": 1.0,
+        "reason": "No dwelling should open directly from such stairway but should be reached through intervening lobby, access balcony or corridor."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "dwelling_unit",
+        "reason": "No dwelling should open directly from such stairway."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Every stairway serving a flat or maisonette more than 2 storeys above ground level should be enclosed and separated from the remainder of the building by fire-resistant walls and self-closing fire-resistant doors."
+  },
+  {
+    "type": "sick_room_boarding_school",
+    "building_type": "school",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "matron_quarters",
+        "strength": 0.7,
+        "reason": "In small schools placed near matron next to general sleeping quarters."
+      },
+      {
+        "type": "sleeping_quarters",
+        "strength": 0.5,
+        "reason": "In small schools placed near matron next to general sleeping quarters."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "In large schools can be in a separate building with doctors and nurses quarters. Provide separately for boys and girls."
+  },
+  {
+    "type": "junior_teacher_quarters",
+    "building_type": "school",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "day_room",
+        "strength": 0.5,
+        "reason": "Junior teachers need study near to day rm space."
+      },
+      {
+        "type": "pupil_sleeping_area",
+        "strength": 0.5,
+        "reason": "Junior teachers need bedr near to pupils' sleeping accn."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "lecture_theatre",
+    "building_type": "school",
+    "zone": "public",
+    "group": "learning",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "preparation_room",
+        "strength": 0.7,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      },
+      {
+        "type": "projection_room",
+        "strength": 0.7,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      },
+      {
+        "type": "workshop",
+        "strength": 0.5,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      },
+      {
+        "type": "changing_room",
+        "strength": 0.5,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      },
+      {
+        "type": "studio",
+        "strength": 0.5,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      },
+      {
+        "type": "storage",
+        "strength": 0.5,
+        "reason": "ancillary spaces such as preparation rm, projector rm, workshops, changing rm, studios and sto."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "If policy to hire lecture theatre to outside organisations, consider improved space standards and environmental conditions."
+  },
+  {
+    "type": "design_studio",
+    "building_type": "school",
+    "zone": "semi_public",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "workshop",
+        "strength": 0.7,
+        "reason": "Should be next to appropriate workr or workshop."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Good lighting essential, both natural and artificial."
+  },
+  {
+    "type": "workshop_art",
+    "building_type": "school",
+    "zone": "semi_public",
+    "group": "work",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "design_studio",
+        "strength": 0.7,
+        "reason": "Design studios should be next to appropriate workshop."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "metal, wood and plastics workshops where large machines may be installed best sited on ground or basement level."
+  },
+  {
+    "type": "refectory",
+    "building_type": "school",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "kitchen",
+        "strength": 1.0,
+        "reason": "Kitchen, servery (service) and sto area between 40-50% of refectory."
+      },
+      {
+        "type": "servery",
+        "strength": 1.0,
+        "reason": "Kitchen, servery (service) and sto area between 40-50% of refectory."
+      },
+      {
+        "type": "storage",
+        "strength": 1.0,
+        "reason": "Kitchen, servery (service) and sto area between 40-50% of refectory."
+      },
+      {
+        "type": "wc",
+        "strength": 0.5,
+        "reason": "Sanitary... should be provided next to dining rm."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "library",
+    "building_type": "library",
+    "zone": "public",
+    "group": "learning",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "entrance",
+        "strength": 0.7,
+        "reason": "Control area: Close to or within sight of bldg entrance."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Enquiry desk should be near catalogue guide and bibliographies. Can help to share supervision with control."
+  },
+  {
+    "type": "inpatient_care_unit",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "diagnosis_and_treatment_area",
+        "strength": 1.0,
+        "reason": "In early planning relationship between these significant; diagnosis and treatment appears as linking function."
+      },
+      {
+        "type": "outpatient_department",
+        "strength": 0.5,
+        "reason": "Hospital essentially divided into 2 main units: inpatient care and outpatient care."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Max distance from bed to wc is 12 m. Max distance from nurse working rm to furthest bed is approx 20 m."
+  },
+  {
+    "type": "outpatient_department",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "diagnosis_and_treatment_area",
+        "strength": 1.0,
+        "reason": "In early planning relationship between these significant; diagnosis and treatment appears as linking function."
+      },
+      {
+        "type": "inpatient_care_unit",
+        "strength": 0.5,
+        "reason": "Hospital essentially divided into 2 main units: inpatient care and outpatient care."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "long_stay_ward",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "diagnostic_and_treatment_services",
+        "strength": 0.5,
+        "reason": "need access to diagnostic and treatment services, so wherever possible should be built on same development as DGH (community hospital)."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Wc and washing places must be near to both sleeping and day areas."
+  },
+  {
+    "type": "psychiatric_center",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "medical_center",
+        "strength": 0.5,
+        "reason": "Association with med centre desirable but important psychologically psychiatric centre maintain own identity and character."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "accident_and_emergency_department",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "radiology",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly radiology..."
+      },
+      {
+        "type": "plaster_room",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly... plaster rm..."
+      },
+      {
+        "type": "surgical_operating_theatre",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly... surgical (OPD)..."
+      },
+      {
+        "type": "short_stay_ward",
+        "strength": 1.0,
+        "reason": "Dept must have direct access for patients on trolleys to all parts of hospital, particularly... and short stay wards."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Resuscitation rm must be close to entrances. A&E need to be on good access roads with drive-in entrances for ambulances."
+  },
+  {
+    "type": "diagnostic_radiology_department",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "outpatient_department",
+        "strength": 0.5,
+        "reason": "Dept therefore has relationship to OPD, medical, intensive care and surgical units."
+      },
+      {
+        "type": "medical_ward",
+        "strength": 0.5,
+        "reason": "Dept therefore has relationship to OPD, medical, intensive care and surgical units."
+      },
+      {
+        "type": "intensive_care_unit",
+        "strength": 0.5,
+        "reason": "Dept therefore has relationship to OPD, medical, intensive care and surgical units."
+      },
+      {
+        "type": "surgical_unit",
+        "strength": 0.5,
+        "reason": "Dept therefore has relationship to OPD, medical, intensive care and surgical units."
+      },
+      {
+        "type": "x_ray_room",
+        "strength": 0.7,
+        "reason": "barium preparations and wc for patients who have had barium enemas both next to 2 x-ray rm."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "operating_theatre_suite",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "delivery_suite",
+        "strength": 0.5,
+        "reason": "Delivery suites, formerly completely separated from surgical, today commonly alongside or integrated."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "intensive_care_unit",
+    "building_type": "hospital",
+    "zone": "private",
+    "group": "clinical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "operating_theatre",
+        "strength": 0.7,
+        "reason": "Intensive care units must therefore be close to operating theatres."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "physical_medicine_department",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Because most attenders disabled accn should be on ground floor with car parking close by."
+  },
+  {
+    "type": "professional_library_hospital",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "learning",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "educational_area",
+        "strength": 0.7,
+        "reason": "Professional normally attached educational areas."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "community_health_center",
+    "building_type": "hospital",
+    "zone": "public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Sites must be near public transport routes."
+  },
+  {
+    "type": "chiropody_room",
+    "building_type": "hospital",
+    "zone": "semi_public",
+    "group": "clinical",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": 11.0,
+    "notes": "Should be on ground floor or accessible by elevator."
+  },
+  {
+    "type": "mosque",
+    "building_type": "general",
+    "zone": "public",
+    "group": "worship",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "ablutions_area",
+        "strength": 0.7,
+        "reason": "modern western examples... include these [ablutions] with other toilet arrangements in part of bldg next to nearby congregation hall."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "sales_area",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "sales",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "entrance",
+        "strength": 0.7,
+        "reason": "Should be... as near entrance floor as possible."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Should be immediately above one another. Basement better for selling than additional upper storey."
+  },
+  {
+    "type": "stock_room_retail",
+    "building_type": "retail",
+    "zone": "service",
+    "group": "storage",
+    "floor": "upper",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "stock rm and staff rm best located on upper storeys, with offices on highest floor."
+  },
+  {
+    "type": "restaurant",
+    "building_type": "retail",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "bar",
+        "strength": 0.5,
+        "reason": "Traditional and specialty restaurants frequently have aperitif bar associated with them for waiting customers."
+      }
+    ],
+    "avoid": [
+      {
+        "type": "kitchen",
+        "reason": "Provide acoustic lobby to service doors between restaurant and kitchen."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "kitchen_hotel",
+    "building_type": "hotel",
+    "zone": "service",
+    "group": "food_preparation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "main_restaurant",
+        "strength": 0.7,
+        "reason": "If not possible [to have all catering on one level] main kitchen should be on level with main restaurant."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Should be planned on one level if possible to serve all catering outlets."
+  },
+  {
+    "type": "cocktail_bar",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "hotel_lobby",
+        "strength": 0.5,
+        "reason": "should be planned as comfortable intermediary waiting area between hotel lobby and main restaurant."
+      },
+      {
+        "type": "main_restaurant",
+        "strength": 0.5,
+        "reason": "should be planned as comfortable intermediary waiting area between hotel lobby and main restaurant."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "motel",
+    "building_type": "hotel",
+    "zone": "public",
+    "group": "hospitality",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "restaurant",
+        "strength": 0.3,
+        "reason": "Restaurant, petrol and garage services need not be connected to motel but should be available nearby."
+      },
+      {
+        "type": "petrol_station",
+        "strength": 0.3,
+        "reason": "Restaurant, petrol and garage services need not be connected to motel but should be available nearby."
+      },
+      {
+        "type": "garage",
+        "strength": 0.3,
+        "reason": "Restaurant, petrol and garage services need not be connected to motel but should be available nearby."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "lavatory_office",
+    "building_type": "office",
+    "zone": "service",
+    "group": "sanitary",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "lavatory_office",
+        "strength": 0.5,
+        "reason": "Proportion men and women on each floor may change: desirable that male and female wc be adjacent so that replanning possible using same ducts."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "interview_room_office",
+    "building_type": "office",
+    "zone": "semi_public",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "main_entrance",
+        "strength": 0.5,
+        "reason": "close to main entrance & dept with major usage; may require waiting ar adjacent if used frequently."
+      },
+      {
+        "type": "waiting_area",
+        "strength": 0.5,
+        "reason": "close to main entrance & dept with major usage; may require waiting ar adjacent if used frequently."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "rest_area_office",
+    "building_type": "office",
+    "zone": "private",
+    "group": "social",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "cloakroom",
+        "strength": 0.5,
+        "reason": "adjacent to do, wc & rest rm; equally accessible to all personnel on each floor."
+      },
+      {
+        "type": "wc",
+        "strength": 0.5,
+        "reason": "adjacent to do, wc & rest rm; equally accessible to all personnel on each floor."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "loading_bay",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "logistics",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "production_area",
+        "strength": 1.0,
+        "reason": "Link between production or sto process and distribution system."
+      },
+      {
+        "type": "storage_area",
+        "strength": 1.0,
+        "reason": "Link between production or sto process and distribution system."
+      },
+      {
+        "type": "circulation_area",
+        "strength": 1.0,
+        "reason": "loading bays must never be considered in isolation; must be related to circulation and check-off area behind them."
+      },
+      {
+        "type": "check_off_area",
+        "strength": 1.0,
+        "reason": "loading bays must never be considered in isolation; must be related to circulation and check-off area behind them."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Separate loading bays for incoming and despatch."
+  },
+  {
+    "type": "laboratory",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "staff_room",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "seminar_room",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "office",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "library",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "storage",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "plant_room",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      },
+      {
+        "type": "preparation_room",
+        "strength": 0.3,
+        "reason": "Space for related activities needed in addition to general lab provision: staff, seminar, small off, lib, do, sto, plant, preparation."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "arrangement of heavy eqp, fume cupboards, wash-up etc grouped in central service zones."
+  },
+  {
+    "type": "milking_parlour",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "work",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "collecting_area",
+        "strength": 1.0,
+        "reason": "before milking cows moved from resting and feeding area to collecting area next milking parlour."
+      },
+      {
+        "type": "dairy",
+        "strength": 0.7,
+        "reason": "Dairy: normally attached milking parlour reduce length of pipe runs."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "motor_room_dairy",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "service",
+    "floor": "ground",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "dairy",
+        "reason": "Motor rm should be separate from dairy."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": 3.5,
+    "notes": null
+  },
+  {
+    "type": "office_dairy",
+    "building_type": "industrial",
+    "zone": "private",
+    "group": "work",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "milking_parlour",
+        "strength": 0.5,
+        "reason": "Office to accommodate table, wall charts etc should be sited with clear view of parlour and area next to unit."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": null
+  },
+  {
+    "type": "bull_pen",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "animal_housing",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "collecting_area",
+        "strength": 0.5,
+        "reason": "Pen can be sited near collecting area so that cows on their way to milking parlour may see bull."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Exercising yard (unroofed) often provided next to bull pen (20\u201335 m2)."
+  },
+  {
+    "type": "workshop_farm",
+    "building_type": "industrial",
+    "zone": "service",
+    "group": "work",
+    "floor": "ground",
+    "adjacent_to": [
+      {
+        "type": "fuel_store",
+        "strength": 0.5,
+        "reason": "Oil-tanks to workshop and turning area, raised on concrete walls to allow gravity filling of machinery."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Fully enclosed, insulated bldg 4000 to eaves, equipped with sliding door, water source, el light and power points, forge with chimney or point for el forge, operating pit with gantry beam over, racks above work benches. Outside concreted drained turning area and floodlight."
+  },
+  {
+    "type": "boiler_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "air_handling_plant_room",
+        "strength": 0.7,
+        "reason": "Connexion to boiler and chiller rm by heating and chilled water pipework."
+      },
+      {
+        "type": "chiller_room",
+        "strength": 0.7,
+        "reason": "Connexion to boiler and chiller rm by heating and chilled water pipework."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "On pressure jet boilers, the burner forced-draught fan assembly projects considerably from the front and is often hinged for access. In larger sizes, considerable space is required at the back for easy bend flue connexion."
+  },
+  {
+    "type": "hot_water_cylinder_cupboard",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Must be installed with enough space to make and unmake connexions and to fit or remove the cylinder. Large indirect cylinders have a bolted head and require withdrawal space for the internal annular heater. Horizontal cylinders are useful if headroom is limited, but vertical cylinders are more efficient."
+  },
+  {
+    "type": "tank_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "upper",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Should be located well above the highest distribution pipework and outlets to give adequate head and flow rate. A clear space of 500mm around and above all tanks is necessary for access. In all but the smallest buildings, there should be at least 2 cold water storage tanks to allow for maintenance without interrupting supply. A drip tray is often provided to prevent condensation from damaging ceilings below."
+  },
+  {
+    "type": "air_handling_plant_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "upper",
+    "adjacent_to": [
+      {
+        "type": "exterior",
+        "strength": 0.7,
+        "reason": "Large fresh air inlet and exhaust openings required: for economy should lead directly to outside."
+      },
+      {
+        "type": "boiler_room",
+        "strength": 0.7,
+        "reason": "Connexion to boiler and chiller rm by heating and chilled water pipework."
+      },
+      {
+        "type": "chiller_room",
+        "strength": 0.7,
+        "reason": "Connexion to boiler and chiller rm by heating and chilled water pipework."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "Generally positioned on top of the building to reduce noise problems and take in fresh air well above street level. Requires space alongside the unit, slightly wider than the unit itself, to allow for withdrawal of individual components. Elsewhere, a minimum of 500mm access space should be provided. Silencers are generally necessary on supply and extract ductwork and should ideally be located halfway through the plant room wall or floor."
+  },
+  {
+    "type": "general_office_space",
+    "building_type": "office",
+    "zone": "public",
+    "group": "work",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "General lighting luminaires should be arranged in rows parallel to the window wall, with each row switched separately. In air-conditioned buildings, extract air should be drawn through 'air-handling' luminaires. In office filing spaces, the window cill is usually fixed by the dimensions of the filing cupboards."
+  },
+  {
+    "type": "corridor",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Should be not less than 1200mm wide for wheelchair users to position themselves to open doors in the end wall or at the side. Doors opening into a corridor must not cause obstruction within the corridor. At an end door, the door should be offset to give maximum space beside the handle for wheelchair users."
+  },
+  {
+    "type": "wc_cubicle",
+    "building_type": "general",
+    "zone": "service",
+    "group": "sanitary",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "In small rooms, such as WC cubicles, side-hung doors should open outwards or sliding doors should be used."
+  },
+  {
+    "type": "kitchen",
+    "building_type": "residential",
+    "zone": "service",
+    "group": "service",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "In kitchens, window cills are often high to provide a splash-back."
+  },
+  {
+    "type": "stair",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "landing",
+        "strength": 1.0,
+        "reason": "Must be landing at top and bottom with going not less than width of stair."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Maximum of 16 risers allowed in each flight. In very long stairways, there must be a change of direction of 30 degrees or more at a landing after not more than 36 rises in consecutive flights. Clear headroom of 2000mm must be maintained. Fire escape stairs must be built within an enclosed shaft with fire-rated, self-closing doors. Doorswings should not extend over steps."
+  },
+  {
+    "type": "landing",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [
+      {
+        "type": "stair",
+        "strength": 1.0,
+        "reason": "Stairs must have a landing at top and bottom."
+      }
+    ],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Going (depth) of landing must not be less than the width of the stair. Landings between flights must be level and unobstructed."
+  },
+  {
+    "type": "escalator",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "When escalators extend through fire compartment boundaries, self-closing shutters are required. Superimposed flights occupy the least plan area but require passengers to walk between successive rises. Crossover arrangement eliminates this walk."
+  },
+  {
+    "type": "elevator_machine_room",
+    "building_type": "general",
+    "zone": "service",
+    "group": "mechanical",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "bedroom",
+        "reason": "In residential bldg and hotels... Bedr should be remote from machine rm."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "For electro-hydraulic elevators, the motor room need not be at the top of the shaft and may be remote."
+  },
+  {
+    "type": "elevator_lobby",
+    "building_type": "general",
+    "zone": "circulation",
+    "group": "circulation",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [],
+    "open_to": [],
+    "requires_natural_light": false,
+    "requires_ventilation": false,
+    "min_area_m2": null,
+    "notes": "Elevators serving a single zone of an upper floor should be grouped in plan with interlinked controls. No more than 4 elevator entrances should be alongside each other. Facing entrances should be 2500-3500mm apart. Elevator entrances should not lie on opposite sides of a circulation route. For disabled access, there should be a clear space of at least 1500 x 1500mm before each lift door."
+  },
+  {
+    "type": "bedroom",
+    "building_type": "residential",
+    "zone": "private",
+    "group": "sleeping",
+    "floor": "any",
+    "adjacent_to": [],
+    "avoid": [
+      {
+        "type": "elevator_machine_room",
+        "reason": "In residential bldg and hotels... Bedr should be remote from machine rm."
+      },
+      {
+        "type": "elevator_shaft",
+        "reason": "In residential bldg and hotels... walls carrying landing door eqp should not be adjacent to them [bedrooms]."
+      }
+    ],
+    "open_to": [],
+    "requires_natural_light": true,
+    "requires_ventilation": true,
+    "min_area_m2": null,
+    "notes": "In hotels and residential buildings, the risk of noise carried through structural continuity from elevators should be examined."
+  }
+]
